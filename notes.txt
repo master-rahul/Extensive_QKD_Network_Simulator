@@ -1,0 +1,31 @@
+############################## TKINTER NOTES ######################################
+
+    * root = entire application
+    * Widgets (Label, Button, Canvas, Frame) = UI components
+    * Layout managers (pack, grid, place) = positioning system
+    * mainloop() = keeps everything running, waits for events(mouse, keyboard, window)
+
+    (a) Root window
+
+        * Entry point of the application
+        * Only one instance (Tk())
+
+    (b) Widgets (UI elements)
+
+        Common ones:
+
+        * Label → display text
+        * Button → trigger actions
+        * Canvas → draw shapes (important for your simulator)
+        * Frame → container for grouping
+
+    (c) Layout system
+
+        Controls where things appear
+
+        * pack() → simple stacking
+        * grid() → rows/columns
+        * place() → exact coordinates
+
+##################################################################################
+
