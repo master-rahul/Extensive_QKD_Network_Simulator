@@ -1,4 +1,4 @@
-# /src/gui/node_dialog.py
+# /src/gui/node_dialog.
 import tkinter as tk
 from tkinter import ttk
 
@@ -88,9 +88,12 @@ class NodeDialog:
 
         # ===== Mouse scroll =====
         def _on_mousewheel(event):
-            canvas.yview_scroll(int(-1 * (event.delta / 10)), "units")
+            if not canvas.winfo_exists():
+                return
+            canvas.yview_scroll(int(-1 * (event.delta / 120)), "units")
 
-        canvas.bind_all("<MouseWheel>", _on_mousewheel)
+        canvas.bind("<Enter>", lambda e: canvas.bind("<MouseWheel>", _on_mousewheel))
+        canvas.bind("<Leave>", lambda e: canvas.unbind("<MouseWheel>"))
 
         # Force scroll init
         canvas.update_idletasks()

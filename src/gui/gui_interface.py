@@ -28,6 +28,10 @@ class QKDGuiApp:
         self.node_param_config = node_param_config
         self.node_radius = 40
 
+        self.scale = 1.0
+        self.min_scale = 0.4
+        self.max_scale = 2.5
+
         # ==========  Colours ==========
 
         self.bg_menubar = "#3D3D3D"
@@ -94,15 +98,63 @@ class QKDGuiApp:
                                          cursor='hand2')
         self.add_link_button.pack(side='left', pady=0)
 
+        self.zoom_in_btn = tk.Button(
+                                     self.menubar, text="Zoom +",
+                                     command=lambda: self.zoom(1.1, self.canvas.winfo_width()//2, 
+                                     self.canvas.winfo_height()//2))
+        self.zoom_in_btn.pack(side="left")
+
+        self.zoom_out_btn = tk.Button(
+                                     self.menubar, text="Zoom -",
+                                     command=lambda: self.zoom(0.9,self.canvas.winfo_width()//2,
+                                     self.canvas.winfo_height()//2))
+        self.zoom_out_btn.pack(side="left")
+
         # ========= Canvas Configuration =========
-        self.canvas = tk.Canvas(root, bg="#595d76", highlightthickness=1)
-        self.canvas.pack(fill="both", expand=True, padx=1, pady=1)
+        # ===== Canvas Container =====
+        canvas_container = tk.Frame(root)
+        canvas_container.pack(fill="both", expand=True)
+
+        # Grid layout (IMPORTANT)
+        canvas_container.rowconfigure(0, weight=1)
+        canvas_container.columnconfigure(0, weight=1)
+
+        # Canvas
+        self.canvas = tk.Canvas(
+            canvas_container,
+            bg="#595d76",
+            highlightthickness=1
+        )
+
+        # Scrollbars
+        self.v_scroll = tk.Scrollbar(canvas_container, orient="vertical", command=self.canvas.yview)
+        self.h_scroll = tk.Scrollbar(canvas_container, orient="horizontal", command=self.canvas.xview)
+
+        self.canvas.configure(
+            yscrollcommand=self.v_scroll.set,
+            xscrollcommand=self.h_scroll.set
+        )
+
+        # GRID (better than pack here)
+        self.canvas.grid(row=0, column=0, sticky="nsew")
+        self.v_scroll.grid(row=0, column=1, sticky="ns")
+        self.h_scroll.grid(row=1, column=0, sticky="ew")
+
+        # Initial large scroll region
+        self.canvas.configure(scrollregion=(-2000, -2000, 2000, 2000))
 
         self.canvas.bind("<Button-1>", self.on_canvas_click)
 
         self.canvas.tag_bind("node", "<ButtonPress-1>", self.on_node_press)
         self.canvas.tag_bind("node", "<B1-Motion>", self.on_node_drag)
         self.canvas.tag_bind("node", "<ButtonRelease-1>", self.on_node_release)
+
+        # Windows / Mac
+        self.canvas.bind("<MouseWheel>", self.on_mouse_wheel)
+
+        # Linux
+        # self.canvas.bind("<Button-4>", self.on_mouse_wheel)  # scroll up
+        # self.canvas.bind("<Button-5>", self.on_mouse_wheel)  # scroll down
 
         self.canvas.tag_lower("link")   # all links behind
         self.canvas.tag_raise("node")   # all nodes on top
@@ -172,6 +224,53 @@ class QKDGuiApp:
         # Reset button color
         self.add_node_button.config(bg=self.bg_button)
 
+    # ============== MOUSE SCROLL ==============
+    def update_scroll_region(self):
+        bbox = self.canvas.bbox("all")
+        if bbox:
+            x1, y1, x2, y2 = bbox
+            margin = 1000
+            self.canvas.configure(
+                scrollregion=(x1 - margin, y1 - margin, x2 + margin, y2 + margin)
+            )
+    def on_mouse_wheel(self, event):
+        if event.num == 4 or event.delta > 0:
+            self.zoom(1.1, event.x, event.y)   # zoom in
+        elif event.num == 5 or event.delta < 0:
+            self.zoom(0.9, event.x, event.y)   # zoom out
+    
+    def zoom(self, factor, cx, cy):
+        new_scale = self.scale * factor
+
+        if new_scale < self.min_scale or new_scale > self.max_scale:
+            return
+
+        self.scale = new_scale
+
+        # ✅ scale node positions
+        for node in self.nodes:
+            node["x"] = cx + (node["x"] - cx) * factor
+            node["y"] = cy + (node["y"] - cy) * factor
+
+        # ✅ scale node radius
+        self.node_radius *= factor
+
+        # ✅ update visuals
+        for node in self.nodes:
+            x, y = node["x"], node["y"]
+            r = self.node_radius
+
+            self.canvas.coords(
+                node["id"],
+                x - r, y - r,
+                x + r, y + r
+            )
+
+            self.canvas.coords(node["text_id"], x, y)
+
+        self.update_link_positions()
+        self.update_scroll_region()
+
     # ========= Mouse Click Functions ==========
 
     def on_canvas_click(self, event):
@@ -211,8 +310,7 @@ class QKDGuiApp:
                 
                 self.open_link_dialog(self.selected_node, node)
                 self.disselect_node()
-
-
+                
     # ========== Node Creation ===========
     def create_node_with_config(self, x, y, name, node_type, params):
         # ===== Overlap Check =====
@@ -260,6 +358,7 @@ class QKDGuiApp:
             "params": params
         })
         self.node_counter += 1
+        self.update_scroll_region()
         print(f"{name} ({node_type}) → {params}")
     
     # ===================== NODE MOVEMENT ====================
@@ -318,6 +417,7 @@ class QKDGuiApp:
 
         # update links
         self.update_link_positions()
+        self.update_scroll_region()
 
     def on_node_release(self, event):
         self.drag_node = None
