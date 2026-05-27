@@ -22,6 +22,21 @@ class CanvasArea:
         self.canvas.bind("<B1-Motion>", self.on_drag)
         self.canvas.bind("<ButtonRelease-1>", self.on_release)
         self.canvas.bind("<Motion>", self.on_motion)
+        self.canvas.bind("<Button-2>", self.on_right_click)  # Add right-click
+
+    def on_right_click(self, event):
+        """Handle right-click for properties"""
+        x, y = event.x, event.y
+        
+        node_id = self.find_node_at_position(x, y)
+        if node_id:
+            self.app.properties_dialog.show_node_properties(node_id)
+            return
+        
+        link_id = self.find_link_at_position(x, y)
+        if link_id:
+            self.app.properties_dialog.show_link_properties(link_id)
+            return
     
     def is_within_bounds(self, x, y):
         """Check if position is within canvas bounds with margin"""

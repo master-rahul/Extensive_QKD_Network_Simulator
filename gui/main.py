@@ -10,6 +10,7 @@ from toolbar import Toolbar
 from left_panel import LeftPanel
 from canvas_area import CanvasArea
 from logger import CanvasLogger
+from properties_dialog import PropertiesDialog
 
 class QKDGuiApp:
     def __init__(self, root):
@@ -23,6 +24,7 @@ class QKDGuiApp:
         self.link_counter = 0
         self.is_locked = False
         self.current_color = None
+        self.properties_dialog = PropertiesDialog(self)
         
         # For link creation
         self.first_node = None  # First selected node for link
@@ -411,18 +413,19 @@ class QKDGuiApp:
                 "links": []
             }
             
-            # Save nodes
+            # Save nodes with properties
             for node in self.nodes:
                 node_data = {
                     "id": node["id"],
                     "type": node["type"],
                     "color": node["color"],
                     "x": node["x"],
-                    "y": node["y"]
+                    "y": node["y"],
+                    "properties": node.get("properties", {})
                 }
                 topology["nodes"].append(node_data)
             
-            # Save links
+            # Save links with properties
             for link in self.links:
                 link_data = {
                     "id": link["id"],
@@ -430,7 +433,8 @@ class QKDGuiApp:
                     "target": link["target"],
                     "type": link["type"],
                     "color": link["color"],
-                    "offset_index": link["offset_index"]
+                    "offset_index": link["offset_index"],
+                    "properties": link.get("properties", {})
                 }
                 topology["links"].append(link_data)
             
@@ -440,8 +444,6 @@ class QKDGuiApp:
             
             self.logger.log_topology_saved(filename)
             self.update_status(f"Saved to {os.path.basename(filename)}")
-            
-            # Update window title
             self.root.title(f"Optical QKD Network GUI - {os.path.basename(filename)}")
             
         except Exception as e:
@@ -456,9 +458,9 @@ class QKDGuiApp:
                 "Do you want to save the current topology before loading?",
                 detail="All unsaved changes will be lost."
             )
-            if response is None:  # Cancel
+            if response is None:
                 return
-            elif response:  # Yes - save first
+            elif response:
                 self.save_topology()
         
         filename = filedialog.askopenfilename(
@@ -475,17 +477,9 @@ class QKDGuiApp:
                     topology = json.load(f)
                 
                 # Clear current canvas
-                self.canvas_area.clear()
-                self.nodes.clear()
-                self.links.clear()
-                self.node_counter = 0
-                self.link_counter = 0
-                self.first_node = None
-                self.logger.log_canvas_cleared()
-                self.save_state()
-                self.update_status("Canvas cleared")
+                self.clear_canvas()
                 
-                # Restore nodes
+                # Restore nodes with properties
                 for node_data in topology["nodes"]:
                     self.node_counter = max(self.node_counter, int(node_data["id"].split("_")[1]))
                     self.create_node(
@@ -494,8 +488,12 @@ class QKDGuiApp:
                         node_data["x"],
                         node_data["y"]
                     )
+                    # Restore properties
+                    node = self.nodes[-1]  # Last created node
+                    if "properties" in node_data:
+                        node["properties"] = node_data["properties"]
                 
-                # Restore links
+                # Restore links with properties
                 for link_data in topology["links"]:
                     self.link_counter = max(self.link_counter, int(link_data["id"].split("_")[1]))
                     source_node = self.get_node_by_id(link_data["source"])
@@ -519,7 +517,8 @@ class QKDGuiApp:
                             "type": link_data["type"],
                             "color": link_data["color"],
                             "offset_index": offset_index,
-                            "items": line_items
+                            "items": line_items,
+                            "properties": link_data.get("properties", {})
                         }
                         self.links.append(link_info)
                 

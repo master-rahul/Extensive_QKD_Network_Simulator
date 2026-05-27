@@ -72,11 +72,27 @@ class CanvasLogger:
     
     def log_topology_saved(self, filename):
         """Log when topology is saved"""
-        self.logger.info(f"TOPOLOGY_SAVED | File: {filename}")
-    
+        node_count = len(self.app.nodes) if hasattr(self, 'app') else 0
+        link_count = len(self.app.links) if hasattr(self, 'app') else 0
+        self.logger.info(f"TOPOLOGY_SAVED | File: {filename} | Nodes: {node_count} | Links: {link_count}")
+
     def log_topology_loaded(self, filename):
         """Log when topology is loaded"""
-        self.logger.info(f"TOPOLOGY_LOADED | File: {filename}")
+        node_count = len(self.app.nodes) if hasattr(self, 'app') else 0
+        link_count = len(self.app.links) if hasattr(self, 'app') else 0
+        self.logger.info(f"TOPOLOGY_LOADED | File: {filename} | Nodes: {node_count} | Links: {link_count}")
+
+    def log_properties_updated(self, item_id, item_type):
+        """Log when properties are updated"""
+        self.logger.info(f"PROPERTIES_UPDATED | ID: {item_id} | Type: {item_type}")
+
+    def log_node_deleted(self, node_id, node_type):
+        """Log when a node is deleted"""
+        self.logger.info(f"NODE_DELETED | ID: {node_id} | Type: {node_type}")
+
+    def log_link_deleted(self, link_id, link_type):
+        """Log when a link is deleted"""
+        self.logger.info(f"LINK_DELETED | ID: {link_id} | Type: {link_type}")
     
     def log_new_topology(self):
         """Log when new topology is created"""
