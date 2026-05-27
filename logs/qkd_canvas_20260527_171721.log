@@ -1,0 +1,52 @@
+2026-05-27 17:17:21 | INFO     | ============================================================
+2026-05-27 17:17:21 | INFO     | QKD Canvas Logger Started
+2026-05-27 17:17:21 | INFO     | ============================================================
+2026-05-27 17:17:21 | INFO     | Application started successfully
+2026-05-27 17:17:24 | INFO     | MODE_CHANGED | New Mode: add_qkd_node
+2026-05-27 17:17:24 | INFO     | NODE_ADDED | ID: node_1 | Type: qkd_node | Position: (300, 146)
+2026-05-27 17:17:25 | INFO     | MODE_CHANGED | New Mode: add_trusted_repeater_node
+2026-05-27 17:17:25 | INFO     | NODE_ADDED | ID: node_2 | Type: trusted_repeater_node | Position: (514, 322)
+2026-05-27 17:17:26 | INFO     | MODE_CHANGED | New Mode: add_hybrid_repeater
+2026-05-27 17:17:26 | INFO     | NODE_ADDED | ID: node_3 | Type: hybrid_repeater | Position: (670, 175)
+2026-05-27 17:17:27 | INFO     | MODE_CHANGED | New Mode: add_classical_repeater
+2026-05-27 17:17:27 | INFO     | NODE_ADDED | ID: node_4 | Type: classical_repeater | Position: (263, 448)
+2026-05-27 17:17:28 | INFO     | MODE_CHANGED | New Mode: link_classical_link
+2026-05-27 17:17:29 | INFO     | LINK_ADDED | ID: link_1 | Type: classical_link | Source: node_1 | Target: node_2
+2026-05-27 17:17:30 | INFO     | MODE_CHANGED | New Mode: link_classical_link
+2026-05-27 17:17:31 | INFO     | LINK_ADDED | ID: link_2 | Type: classical_link | Source: node_4 | Target: node_1
+2026-05-27 17:17:32 | INFO     | MODE_CHANGED | New Mode: link_hybrid_link
+2026-05-27 17:17:35 | DEBUG    | Canvas clicked at (258, 443)
+2026-05-27 17:17:35 | DEBUG    | Canvas clicked at (522, 326)
+2026-05-27 17:17:36 | DEBUG    | Canvas clicked at (263, 457)
+2026-05-27 17:17:36 | INFO     | MODE_CHANGED | New Mode: link_quantum_link
+2026-05-27 17:17:38 | INFO     | LINK_ADDED | ID: link_3 | Type: quantum_link | Source: node_4 | Target: node_2
+2026-05-27 17:17:39 | INFO     | MODE_CHANGED | New Mode: add_hybrid_repeater
+2026-05-27 17:17:41 | INFO     | MODE_CHANGED | New Mode: link_quantum_link
+2026-05-27 17:17:43 | INFO     | LINK_ADDED | ID: link_4 | Type: quantum_link | Source: node_1 | Target: node_3
+2026-05-27 17:17:46 | INFO     | MODE_CHANGED | New Mode: add_trusted_repeater_node
+2026-05-27 17:17:47 | INFO     | NODE_ADDED | ID: node_5 | Type: trusted_repeater_node | Position: (141, 202)
+2026-05-27 17:17:48 | INFO     | MODE_CHANGED | New Mode: link_hybrid_link
+2026-05-27 17:17:50 | INFO     | LINK_ADDED | ID: link_5 | Type: hybrid_link | Source: node_5 | Target: node_4
+2026-05-27 17:17:51 | INFO     | MODE_CHANGED | New Mode: add_hybrid_repeater
+2026-05-27 17:17:54 | INFO     | MODE_CHANGED | New Mode: link_classical_link
+2026-05-27 17:17:57 | DEBUG    | Canvas clicked at (671, 180)
+2026-05-27 17:17:58 | DEBUG    | Canvas clicked at (672, 180)
+2026-05-27 17:17:58 | DEBUG    | Canvas clicked at (672, 180)
+2026-05-27 17:17:59 | INFO     | MODE_CHANGED | New Mode: link_classical_link
+2026-05-27 17:18:00 | INFO     | LINK_ADDED | ID: link_6 | Type: classical_link | Source: node_5 | Target: node_3
+2026-05-27 17:18:06 | INFO     | MODE_CHANGED | New Mode: add_hybrid_repeater
+2026-05-27 17:18:07 | INFO     | NODE_ADDED | ID: node_6 | Type: hybrid_repeater | Position: (160, 117)
+2026-05-27 17:18:08 | DEBUG    | Canvas clicked at (163, 136)
+2026-05-27 17:18:09 | INFO     | MODE_CHANGED | New Mode: add_classical_repeater
+2026-05-27 17:18:12 | INFO     | NODE_ADDED | ID: node_7 | Type: classical_repeater | Position: (102, 65)
+2026-05-27 17:18:13 | INFO     | MODE_CHANGED | New Mode: add_classical_repeater
+2026-05-27 17:18:17 | INFO     | NODE_ADDED | ID: node_8 | Type: classical_repeater | Position: (82, 125)
+2026-05-27 17:18:18 | INFO     | MODE_CHANGED | New Mode: add_hybrid_repeater
+2026-05-27 17:18:21 | INFO     | MODE_CHANGED | New Mode: link_hybrid_link
+2026-05-27 17:18:22 | INFO     | LINK_ADDED | ID: link_7 | Type: hybrid_link | Source: node_6 | Target: node_8
+2026-05-27 17:18:23 | INFO     | MODE_CHANGED | New Mode: link_quantum_link
+2026-05-27 17:18:24 | INFO     | LINK_ADDED | ID: link_8 | Type: quantum_link | Source: node_7 | Target: node_8
+2026-05-27 17:18:25 | INFO     | MODE_CHANGED | New Mode: link_classical_link
+2026-05-27 17:18:26 | INFO     | LINK_ADDED | ID: link_9 | Type: classical_link | Source: node_7 | Target: node_6
+2026-05-27 17:18:33 | INFO     | TOPOLOGY_SAVED | File: /Users/master/Downloads/hello111.qkd
+2026-05-27 17:18:33 | ERROR    | ERROR | Failed to save topology: name 'os' is not defined

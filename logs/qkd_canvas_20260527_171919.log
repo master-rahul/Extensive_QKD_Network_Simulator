@@ -1,0 +1,21 @@
+2026-05-27 17:19:19 | INFO     | ============================================================
+2026-05-27 17:19:19 | INFO     | QKD Canvas Logger Started
+2026-05-27 17:19:19 | INFO     | ============================================================
+2026-05-27 17:19:19 | INFO     | Application started successfully
+2026-05-27 17:19:28 | INFO     | CANVAS_CLEARED | All nodes and links removed
+2026-05-27 17:19:28 | INFO     | NODE_ADDED | ID: node_2 | Type: qkd_node | Position: (275, 150)
+2026-05-27 17:19:28 | INFO     | NODE_ADDED | ID: node_3 | Type: trusted_repeater_node | Position: (731, 272)
+2026-05-27 17:19:28 | INFO     | NODE_ADDED | ID: node_4 | Type: hybrid_repeater | Position: (313, 457)
+2026-05-27 17:19:28 | INFO     | NODE_ADDED | ID: node_5 | Type: qkd_node | Position: (553, 110)
+2026-05-27 17:19:28 | INFO     | TOPOLOGY_LOADED | File: /Users/master/Downloads/hello1111.qkd
+2026-05-27 17:19:37 | INFO     | CANVAS_CLEARED | All nodes and links removed
+2026-05-27 17:19:37 | INFO     | NODE_ADDED | ID: node_2 | Type: qkd_node | Position: (300, 146)
+2026-05-27 17:19:37 | INFO     | NODE_ADDED | ID: node_3 | Type: trusted_repeater_node | Position: (514, 322)
+2026-05-27 17:19:37 | INFO     | NODE_ADDED | ID: node_4 | Type: hybrid_repeater | Position: (670, 175)
+2026-05-27 17:19:37 | INFO     | NODE_ADDED | ID: node_5 | Type: classical_repeater | Position: (263, 448)
+2026-05-27 17:19:37 | INFO     | NODE_ADDED | ID: node_6 | Type: trusted_repeater_node | Position: (141, 202)
+2026-05-27 17:19:37 | INFO     | NODE_ADDED | ID: node_7 | Type: hybrid_repeater | Position: (160, 117)
+2026-05-27 17:19:37 | INFO     | NODE_ADDED | ID: node_8 | Type: classical_repeater | Position: (102, 65)
+2026-05-27 17:19:37 | INFO     | NODE_ADDED | ID: node_9 | Type: classical_repeater | Position: (82, 125)
+2026-05-27 17:19:37 | INFO     | TOPOLOGY_LOADED | File: /Users/master/Downloads/hello111.qkd
+2026-05-27 17:19:39 | DEBUG    | Canvas clicked at (174, 118)

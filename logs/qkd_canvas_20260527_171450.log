@@ -1,0 +1,73 @@
+2026-05-27 17:14:50 | INFO     | ============================================================
+2026-05-27 17:14:50 | INFO     | QKD Canvas Logger Started
+2026-05-27 17:14:50 | INFO     | ============================================================
+2026-05-27 17:14:50 | INFO     | Application started successfully
+2026-05-27 17:14:52 | DEBUG    | Canvas clicked at (303, 143)
+2026-05-27 17:14:53 | INFO     | MODE_CHANGED | New Mode: add_qkd_node
+2026-05-27 17:14:53 | INFO     | NODE_ADDED | ID: node_1 | Type: qkd_node | Position: (371, 159)
+2026-05-27 17:14:53 | DEBUG    | Canvas clicked at (400, 399)
+2026-05-27 17:14:55 | DEBUG    | Canvas clicked at (523, 314)
+2026-05-27 17:14:55 | DEBUG    | Canvas clicked at (80, 176)
+2026-05-27 17:14:56 | INFO     | MODE_CHANGED | New Mode: add_classical_node
+2026-05-27 17:14:56 | INFO     | NODE_ADDED | ID: node_2 | Type: classical_node | Position: (633, 482)
+2026-05-27 17:14:57 | INFO     | MODE_CHANGED | New Mode: add_trusted_repeater_node
+2026-05-27 17:14:57 | INFO     | NODE_ADDED | ID: node_3 | Type: trusted_repeater_node | Position: (710, 169)
+2026-05-27 17:14:58 | DEBUG    | Canvas clicked at (271, 311)
+2026-05-27 17:14:59 | INFO     | MODE_CHANGED | New Mode: add_trusted_repeater_node
+2026-05-27 17:14:59 | INFO     | NODE_ADDED | ID: node_4 | Type: trusted_repeater_node | Position: (126, 277)
+2026-05-27 17:15:00 | INFO     | MODE_CHANGED | New Mode: add_classical_node
+2026-05-27 17:15:00 | INFO     | NODE_ADDED | ID: node_5 | Type: classical_node | Position: (190, 129)
+2026-05-27 17:15:01 | INFO     | MODE_CHANGED | New Mode: add_trusted_repeater_node
+2026-05-27 17:15:01 | INFO     | NODE_ADDED | ID: node_6 | Type: trusted_repeater_node | Position: (466, 422)
+2026-05-27 17:15:02 | INFO     | MODE_CHANGED | New Mode: add_trusted_repeater_node
+2026-05-27 17:15:02 | INFO     | NODE_ADDED | ID: node_7 | Type: trusted_repeater_node | Position: (224, 495)
+2026-05-27 17:15:03 | INFO     | MODE_CHANGED | New Mode: add_qkd_node
+2026-05-27 17:15:03 | INFO     | NODE_ADDED | ID: node_8 | Type: qkd_node | Position: (497, 48)
+2026-05-27 17:15:04 | INFO     | MODE_CHANGED | New Mode: add_classical_node
+2026-05-27 17:15:05 | INFO     | NODE_ADDED | ID: node_9 | Type: classical_node | Position: (686, 332)
+2026-05-27 17:15:06 | INFO     | MODE_CHANGED | New Mode: link_quantum_link
+2026-05-27 17:15:07 | DEBUG    | Canvas clicked at (133, 267)
+2026-05-27 17:15:08 | INFO     | MODE_CHANGED | New Mode: link_quantum_link
+2026-05-27 17:15:09 | INFO     | LINK_ADDED | ID: link_1 | Type: quantum_link | Source: node_4 | Target: node_5
+2026-05-27 17:15:10 | INFO     | MODE_CHANGED | New Mode: link_classical_link
+2026-05-27 17:15:11 | INFO     | LINK_ADDED | ID: link_2 | Type: classical_link | Source: node_5 | Target: node_8
+2026-05-27 17:15:13 | INFO     | MODE_CHANGED | New Mode: link_hybrid_link
+2026-05-27 17:15:14 | INFO     | LINK_ADDED | ID: link_3 | Type: hybrid_link | Source: node_4 | Target: node_7
+2026-05-27 17:15:15 | INFO     | MODE_CHANGED | New Mode: link_hybrid_link
+2026-05-27 17:15:16 | INFO     | LINK_ADDED | ID: link_4 | Type: hybrid_link | Source: node_7 | Target: node_6
+2026-05-27 17:15:17 | INFO     | MODE_CHANGED | New Mode: link_quantum_link
+2026-05-27 17:15:19 | INFO     | LINK_ADDED | ID: link_5 | Type: quantum_link | Source: node_6 | Target: node_1
+2026-05-27 17:15:20 | INFO     | MODE_CHANGED | New Mode: link_quantum_link
+2026-05-27 17:15:21 | INFO     | LINK_ADDED | ID: link_6 | Type: quantum_link | Source: node_1 | Target: node_3
+2026-05-27 17:15:22 | INFO     | MODE_CHANGED | New Mode: link_quantum_link
+2026-05-27 17:15:24 | INFO     | LINK_ADDED | ID: link_7 | Type: quantum_link | Source: node_3 | Target: node_9
+2026-05-27 17:15:24 | DEBUG    | Canvas clicked at (697, 353)
+2026-05-27 17:15:25 | DEBUG    | Canvas clicked at (661, 499)
+2026-05-27 17:15:28 | INFO     | MODE_CHANGED | New Mode: link_hybrid_link
+2026-05-27 17:15:28 | INFO     | MODE_CHANGED | New Mode: link_quantum_link
+2026-05-27 17:15:30 | INFO     | LINK_ADDED | ID: link_8 | Type: quantum_link | Source: node_6 | Target: node_2
+2026-05-27 17:15:31 | INFO     | MODE_CHANGED | New Mode: link_classical_link
+2026-05-27 17:15:32 | INFO     | LINK_ADDED | ID: link_9 | Type: classical_link | Source: node_2 | Target: node_9
+2026-05-27 17:15:35 | INFO     | MODE_CHANGED | New Mode: link_classical_link
+2026-05-27 17:15:36 | INFO     | LINK_ADDED | ID: link_10 | Type: classical_link | Source: node_9 | Target: node_1
+2026-05-27 17:15:37 | INFO     | MODE_CHANGED | New Mode: link_hybrid_link
+2026-05-27 17:15:39 | DEBUG    | Canvas clicked at (236, 483)
+2026-05-27 17:15:40 | INFO     | MODE_CHANGED | New Mode: link_hybrid_link
+2026-05-27 17:15:42 | INFO     | LINK_ADDED | ID: link_11 | Type: hybrid_link | Source: node_7 | Target: node_1
+2026-05-27 17:15:43 | INFO     | MODE_CHANGED | New Mode: link_classical_link
+2026-05-27 17:15:44 | INFO     | LINK_ADDED | ID: link_12 | Type: classical_link | Source: node_5 | Target: node_1
+2026-05-27 17:15:46 | INFO     | MODE_CHANGED | New Mode: link_quantum_link
+2026-05-27 17:15:48 | INFO     | LINK_ADDED | ID: link_13 | Type: quantum_link | Source: node_4 | Target: node_1
+2026-05-27 17:15:50 | INFO     | MODE_CHANGED | New Mode: link_hybrid_link
+2026-05-27 17:15:51 | INFO     | LINK_ADDED | ID: link_14 | Type: hybrid_link | Source: node_8 | Target: node_3
+2026-05-27 17:16:00 | ERROR    | ERROR | Failed to save topology: name 'datetime' is not defined
+2026-05-27 17:16:09 | ERROR    | ERROR | Failed to save topology: name 'datetime' is not defined
+2026-05-27 17:16:11 | ERROR    | ERROR | Failed to save topology: name 'datetime' is not defined
+2026-05-27 17:16:39 | DEBUG    | Canvas clicked at (847, 88)
+2026-05-27 17:16:42 | INFO     | UNDO | Restored previous state
+2026-05-27 17:16:42 | INFO     | UNDO | Restored previous state
+2026-05-27 17:16:42 | INFO     | UNDO | Restored previous state
+2026-05-27 17:16:42 | INFO     | UNDO | Restored previous state
+2026-05-27 17:16:44 | ERROR    | ERROR | Failed to save topology: name 'datetime' is not defined
+2026-05-27 17:16:51 | INFO     | CANVAS_CLEARED | All nodes and links removed
+2026-05-27 17:16:52 | ERROR    | ERROR | Failed to save topology: name 'datetime' is not defined

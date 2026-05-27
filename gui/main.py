@@ -1,7 +1,9 @@
+import os
 import tkinter as tk
 import json
 import copy
 import math
+from datetime import datetime
 from tkinter import ttk, messagebox, filedialog
 from collections import deque
 from toolbar import Toolbar
@@ -51,6 +53,7 @@ class QKDGuiApp:
         
         self.setup_ui()
         self.logger.logger.info("Application started successfully")
+        self.root.protocol("WM_DELETE_WINDOW", self.on_closing)
     
     def setup_ui(self):
         # Toolbar
@@ -295,60 +298,240 @@ class QKDGuiApp:
                     link["items"] = new_items
     
     def new_topology(self):
-        self.clear_canvas()
+        """Start a new topology (clear + reset file)"""
+        if self.nodes or self.links:
+            response = messagebox.askyesnocancel(
+                "New Topology",
+                "Do you want to save the current topology before creating a new one?",
+                detail="All unsaved changes will be lost."
+            )
+            if response is None:  # Cancel
+                return
+            elif response:  # Yes - save first
+                self.save_topology()
+        
+                self.canvas_area.clear()
+
+        self.canvas_area.clear()
+        self.nodes.clear()
+        self.links.clear()
+        self.node_counter = 0
+        self.link_counter = 0
+        self.first_node = None
+        self.logger.log_canvas_cleared()
+        self.save_state()
+        self.update_status("Canvas cleared")
         self.current_file = None
         self.root.title("Optical QKD Network GUI")
         self.logger.log_new_topology()
         self.update_status("New topology created")
 
-    def load_topology(self):
-        filename = filedialog.askopenfilename(
-            filetypes=[("JSON files", "*.json"), ("All files", "*.*")]
-        )
-        if filename:
-            try:
-                with open(filename, 'r') as f:
-                    data = json.load(f)
-                self.current_file = filename
-                self.clear_canvas()
-                # Load nodes and links here (to be implemented)
-                self.logger.log_topology_loaded(filename)
-                self.update_status(f"Loaded from {filename}")
-            except Exception as e:
-                self.logger.log_error(f"Failed to load topology: {str(e)}")
-                messagebox.showerror("Error", f"Failed to load file:\n{str(e)}")
+    # def load_topology(self):
+    #     filename = filedialog.askopenfilename(
+    #         filetypes=[("JSON files", "*.json"), ("All files", "*.*")]
+    #     )
+    #     if filename:
+    #         try:
+    #             with open(filename, 'r') as f:
+    #                 data = json.load(f)
+    #             self.current_file = filename
+    #             self.clear_canvas()
+    #             # Load nodes and links here (to be implemented)
+    #             self.logger.log_topology_loaded(filename)
+    #             self.update_status(f"Loaded from {filename}")
+    #         except Exception as e:
+    #             self.logger.log_error(f"Failed to load topology: {str(e)}")
+    #             messagebox.showerror("Error", f"Failed to load file:\n{str(e)}")
+
+    # def save_topology(self):
+    #     if self.current_file:
+    #         self._save_to_file(self.current_file)
+    #     else:
+    #         self.save_as_topology()
+
+    # def save_as_topology(self):
+    #     filename = filedialog.asksaveasfilename(
+    #         defaultextension=".json",
+    #         filetypes=[("JSON files", "*.json"), ("All files", "*.*")]
+    #     )
+    #     if filename:
+    #         self.current_file = filename
+    #         self._save_to_file(filename)
+
+    # def _save_to_file(self, filename):
+    #     try:
+    #         data = {
+    #             "nodes": [{"id": n["id"], "type": n["type"], "x": n["x"], "y": n["y"]} 
+    #                      for n in self.nodes],
+    #             "links": [{"id": l["id"], "source": l["source"], "target": l["target"], 
+    #                       "type": l["type"], "offset_index": l["offset_index"]} 
+    #                      for l in self.links]
+    #         }
+    #         with open(filename, 'w') as f:
+    #             json.dump(data, f, indent=2)
+    #         self.logger.log_topology_saved(filename)
+    #         self.update_status(f"Saved to {filename}")
+    #     except Exception as e:
+    #         self.logger.log_error(f"Failed to save topology: {str(e)}")
+    #         messagebox.showerror("Error", f"Failed to save file:\n{str(e)}")
 
     def save_topology(self):
+        """Save topology to file"""
         if self.current_file:
             self._save_to_file(self.current_file)
         else:
             self.save_as_topology()
 
     def save_as_topology(self):
+        """Save topology to a new file"""
         filename = filedialog.asksaveasfilename(
             defaultextension=".json",
-            filetypes=[("JSON files", "*.json"), ("All files", "*.*")]
+            filetypes=[
+                ("QKD Topology files", "*.qkd"),
+                ("JSON files", "*.json"), 
+                ("All files", "*.*")
+            ]
         )
         if filename:
             self.current_file = filename
             self._save_to_file(filename)
 
     def _save_to_file(self, filename):
+        """Internal method to save topology to file"""
         try:
-            data = {
-                "nodes": [{"id": n["id"], "type": n["type"], "x": n["x"], "y": n["y"]} 
-                         for n in self.nodes],
-                "links": [{"id": l["id"], "source": l["source"], "target": l["target"], 
-                          "type": l["type"], "offset_index": l["offset_index"]} 
-                         for l in self.links]
+            # Build topology data
+            topology = {
+                "version": "1.0",
+                "metadata": {
+                    "node_counter": self.node_counter,
+                    "link_counter": self.link_counter,
+                    "created_at": str(datetime.now())
+                },
+                "nodes": [],
+                "links": []
             }
+            
+            # Save nodes
+            for node in self.nodes:
+                node_data = {
+                    "id": node["id"],
+                    "type": node["type"],
+                    "color": node["color"],
+                    "x": node["x"],
+                    "y": node["y"]
+                }
+                topology["nodes"].append(node_data)
+            
+            # Save links
+            for link in self.links:
+                link_data = {
+                    "id": link["id"],
+                    "source": link["source"],
+                    "target": link["target"],
+                    "type": link["type"],
+                    "color": link["color"],
+                    "offset_index": link["offset_index"]
+                }
+                topology["links"].append(link_data)
+            
+            # Write to file
             with open(filename, 'w') as f:
-                json.dump(data, f, indent=2)
+                json.dump(topology, f, indent=2)
+            
             self.logger.log_topology_saved(filename)
-            self.update_status(f"Saved to {filename}")
+            self.update_status(f"Saved to {os.path.basename(filename)}")
+            
+            # Update window title
+            self.root.title(f"Optical QKD Network GUI - {os.path.basename(filename)}")
+            
         except Exception as e:
             self.logger.log_error(f"Failed to save topology: {str(e)}")
-            messagebox.showerror("Error", f"Failed to save file:\n{str(e)}")
+            messagebox.showerror("Save Error", f"Failed to save file:\n{str(e)}")
+
+    def load_topology(self):
+        """Load topology from file"""
+        if self.nodes or self.links:
+            response = messagebox.askyesnocancel(
+                "Load Topology",
+                "Do you want to save the current topology before loading?",
+                detail="All unsaved changes will be lost."
+            )
+            if response is None:  # Cancel
+                return
+            elif response:  # Yes - save first
+                self.save_topology()
+        
+        filename = filedialog.askopenfilename(
+            filetypes=[
+                ("QKD Topology files", "*.qkd"),
+                ("JSON files", "*.json"),
+                ("All files", "*.*")
+            ]
+        )
+        
+        if filename:
+            try:
+                with open(filename, 'r') as f:
+                    topology = json.load(f)
+                
+                # Clear current canvas
+                self.canvas_area.clear()
+                self.nodes.clear()
+                self.links.clear()
+                self.node_counter = 0
+                self.link_counter = 0
+                self.first_node = None
+                self.logger.log_canvas_cleared()
+                self.save_state()
+                self.update_status("Canvas cleared")
+                
+                # Restore nodes
+                for node_data in topology["nodes"]:
+                    self.node_counter = max(self.node_counter, int(node_data["id"].split("_")[1]))
+                    self.create_node(
+                        node_data["type"],
+                        node_data["color"],
+                        node_data["x"],
+                        node_data["y"]
+                    )
+                
+                # Restore links
+                for link_data in topology["links"]:
+                    self.link_counter = max(self.link_counter, int(link_data["id"].split("_")[1]))
+                    source_node = self.get_node_by_id(link_data["source"])
+                    target_node = self.get_node_by_id(link_data["target"])
+                    
+                    if source_node and target_node:
+                        offset_index = link_data.get("offset_index", 0)
+                        total_parallel = self.get_link_offset(link_data["source"], link_data["target"])
+                        
+                        line_items = self.canvas_area.create_link(
+                            source_node["x"], source_node["y"],
+                            target_node["x"], target_node["y"],
+                            link_data["type"], link_data["color"],
+                            offset_index, total_parallel, link_data["id"]
+                        )
+                        
+                        link_info = {
+                            "id": link_data["id"],
+                            "source": link_data["source"],
+                            "target": link_data["target"],
+                            "type": link_data["type"],
+                            "color": link_data["color"],
+                            "offset_index": offset_index,
+                            "items": line_items
+                        }
+                        self.links.append(link_info)
+                
+                self.current_file = filename
+                self.root.title(f"Optical QKD Network GUI - {os.path.basename(filename)}")
+                self.logger.log_topology_loaded(filename)
+                self.save_state()
+                self.update_status(f"Loaded from {os.path.basename(filename)}")
+                
+            except Exception as e:
+                self.logger.log_error(f"Failed to load topology: {str(e)}")
+                messagebox.showerror("Load Error", f"Failed to load file:\n{str(e)}")
 
     def undo(self):
         """Undo last action"""
@@ -374,6 +557,15 @@ class QKDGuiApp:
             self.update_status("Nothing to redo")
     
     def clear_canvas(self):
+        """Clear the canvas"""
+        if self.nodes or self.links:
+            if not messagebox.askyesno(
+                "Clear Canvas",
+                "Are you sure you want to clear the canvas?\nAll nodes and links will be deleted.",
+                icon="warning"
+            ):
+                return
+        
         self.canvas_area.clear()
         self.nodes.clear()
         self.links.clear()
@@ -381,8 +573,8 @@ class QKDGuiApp:
         self.link_counter = 0
         self.first_node = None
         self.logger.log_canvas_cleared()
-        self.update_status("Canvas cleared")
         self.save_state()
+        self.update_status("Canvas cleared")
 
 
     def save_state(self):
@@ -437,6 +629,22 @@ class QKDGuiApp:
     def update_status(self, message):
         if hasattr(self, 'status_bar'):
             self.status_bar.config(text=message)
+    
+    def on_closing(self):
+        """Handle window close event"""
+        if self.nodes or self.links:
+            response = messagebox.askyesnocancel(
+                "Exit",
+                "Do you want to save the topology before exiting?",
+                detail="All unsaved changes will be lost."
+            )
+            if response is None:  # Cancel
+                return
+            elif response:  # Yes - save first
+                self.save_topology()
+        
+        self.root.destroy()
+
 
 if __name__ == "__main__":
     root = tk.Tk()

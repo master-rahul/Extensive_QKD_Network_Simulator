@@ -1,0 +1,22 @@
+2026-05-27 17:18:45 | INFO     | ============================================================
+2026-05-27 17:18:45 | INFO     | QKD Canvas Logger Started
+2026-05-27 17:18:45 | INFO     | ============================================================
+2026-05-27 17:18:45 | INFO     | Application started successfully
+2026-05-27 17:18:47 | INFO     | MODE_CHANGED | New Mode: add_qkd_node
+2026-05-27 17:18:47 | INFO     | MODE_CHANGED | New Mode: add_qkd_node
+2026-05-27 17:18:48 | INFO     | NODE_ADDED | ID: node_1 | Type: qkd_node | Position: (275, 150)
+2026-05-27 17:18:48 | INFO     | MODE_CHANGED | New Mode: add_trusted_repeater_node
+2026-05-27 17:18:49 | INFO     | NODE_ADDED | ID: node_2 | Type: trusted_repeater_node | Position: (731, 272)
+2026-05-27 17:18:49 | INFO     | MODE_CHANGED | New Mode: add_hybrid_repeater
+2026-05-27 17:18:50 | INFO     | NODE_ADDED | ID: node_3 | Type: hybrid_repeater | Position: (313, 457)
+2026-05-27 17:18:51 | INFO     | MODE_CHANGED | New Mode: add_qkd_node
+2026-05-27 17:18:51 | INFO     | NODE_ADDED | ID: node_4 | Type: qkd_node | Position: (553, 110)
+2026-05-27 17:18:52 | INFO     | MODE_CHANGED | New Mode: link_quantum_link
+2026-05-27 17:18:53 | INFO     | LINK_ADDED | ID: link_1 | Type: quantum_link | Source: node_1 | Target: node_3
+2026-05-27 17:18:54 | INFO     | MODE_CHANGED | New Mode: link_quantum_link
+2026-05-27 17:18:55 | INFO     | LINK_ADDED | ID: link_2 | Type: quantum_link | Source: node_4 | Target: node_2
+2026-05-27 17:18:56 | INFO     | MODE_CHANGED | New Mode: link_quantum_link
+2026-05-27 17:18:58 | INFO     | LINK_ADDED | ID: link_3 | Type: quantum_link | Source: node_2 | Target: node_1
+2026-05-27 17:19:00 | INFO     | MODE_CHANGED | New Mode: link_hybrid_link
+2026-05-27 17:19:01 | INFO     | LINK_ADDED | ID: link_4 | Type: hybrid_link | Source: node_3 | Target: node_4
+2026-05-27 17:19:06 | INFO     | TOPOLOGY_SAVED | File: /Users/master/Downloads/hello1111.qkd

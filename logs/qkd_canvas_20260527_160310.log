@@ -1,0 +1,8 @@
+2026-05-27 16:03:10 | INFO     | ============================================================
+2026-05-27 16:03:10 | INFO     | QKD Canvas Logger Started
+2026-05-27 16:03:10 | INFO     | ============================================================
+2026-05-27 16:03:10 | INFO     | Application started successfully
+2026-05-27 16:03:20 | INFO     | MODE_CHANGED | New Mode: add_qkd_node
+2026-05-27 16:03:21 | INFO     | NODE_ADDED | ID: node_1 | Type: qkd_node | Position: (403, 151)
+2026-05-27 16:03:22 | INFO     | CANVAS_CLEARED | All nodes and links removed
+2026-05-27 16:03:22 | INFO     | NEW_TOPOLOGY | Fresh topology started

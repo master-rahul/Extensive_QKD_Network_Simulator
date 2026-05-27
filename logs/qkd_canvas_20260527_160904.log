@@ -1,0 +1,36 @@
+2026-05-27 16:09:04 | INFO     | ============================================================
+2026-05-27 16:09:04 | INFO     | QKD Canvas Logger Started
+2026-05-27 16:09:04 | INFO     | ============================================================
+2026-05-27 16:09:04 | INFO     | Application started successfully
+2026-05-27 16:09:05 | INFO     | MODE_CHANGED | New Mode: add_qkd_node
+2026-05-27 16:09:06 | INFO     | MODE_CHANGED | New Mode: add_qkd_node
+2026-05-27 16:09:06 | INFO     | NODE_ADDED | ID: node_1 | Type: qkd_node | Position: (547, 227)
+2026-05-27 16:09:08 | INFO     | CANVAS_CLEARED | All nodes and links removed
+2026-05-27 16:09:08 | INFO     | NEW_TOPOLOGY | Fresh topology started
+2026-05-27 16:09:09 | INFO     | CANVAS_CLEARED | All nodes and links removed
+2026-05-27 16:09:09 | INFO     | NEW_TOPOLOGY | Fresh topology started
+2026-05-27 16:09:09 | INFO     | CANVAS_CLEARED | All nodes and links removed
+2026-05-27 16:09:09 | INFO     | NEW_TOPOLOGY | Fresh topology started
+2026-05-27 16:09:10 | INFO     | CANVAS_CLEARED | All nodes and links removed
+2026-05-27 16:09:10 | INFO     | NEW_TOPOLOGY | Fresh topology started
+2026-05-27 16:09:11 | INFO     | CANVAS_CLEARED | All nodes and links removed
+2026-05-27 16:09:11 | INFO     | NEW_TOPOLOGY | Fresh topology started
+2026-05-27 16:09:12 | DEBUG    | Canvas clicked at (472, 240)
+2026-05-27 16:09:13 | DEBUG    | Canvas clicked at (257, 194)
+2026-05-27 16:09:13 | INFO     | CANVAS_CLEARED | All nodes and links removed
+2026-05-27 16:09:13 | INFO     | NEW_TOPOLOGY | Fresh topology started
+2026-05-27 16:09:14 | DEBUG    | Canvas clicked at (230, 188)
+2026-05-27 16:09:15 | INFO     | CANVAS_CLEARED | All nodes and links removed
+2026-05-27 16:09:16 | INFO     | CANVAS_CLEARED | All nodes and links removed
+2026-05-27 16:09:16 | INFO     | NEW_TOPOLOGY | Fresh topology started
+2026-05-27 16:09:17 | DEBUG    | Canvas clicked at (76, 112)
+2026-05-27 16:09:18 | INFO     | MODE_CHANGED | New Mode: add_qkd_node
+2026-05-27 16:09:18 | INFO     | NODE_ADDED | ID: node_1 | Type: qkd_node | Position: (372, 139)
+2026-05-27 16:09:23 | INFO     | CANVAS_CLEARED | All nodes and links removed
+2026-05-27 16:09:23 | INFO     | NEW_TOPOLOGY | Fresh topology started
+2026-05-27 16:09:26 | DEBUG    | Canvas clicked at (340, 204)
+2026-05-27 16:09:27 | DEBUG    | Canvas clicked at (358, 99)
+2026-05-27 16:09:28 | INFO     | MODE_CHANGED | New Mode: add_qkd_node
+2026-05-27 16:09:28 | INFO     | NODE_ADDED | ID: node_1 | Type: qkd_node | Position: (328, 255)
+2026-05-27 16:09:35 | INFO     | CANVAS_CLEARED | All nodes and links removed
+2026-05-27 16:09:35 | INFO     | NEW_TOPOLOGY | Fresh topology started
