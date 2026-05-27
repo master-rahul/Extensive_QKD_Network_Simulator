@@ -98,17 +98,41 @@ class QKDGuiApp:
                                          cursor='hand2')
         self.add_link_button.pack(side='left', pady=0)
 
-        self.zoom_in_btn = tk.Button(
-                                     self.menubar, text="Zoom +",
-                                     command=lambda: self.zoom(1.1, self.canvas.winfo_width()//2, 
-                                     self.canvas.winfo_height()//2))
-        self.zoom_in_btn.pack(side="left")
+        # ===== Zoom Button Container (RIGHT SIDE) =====
+        self.zoom_frame = tk.Frame(self.menubar, bg=self.bg_menubar)
+        self.zoom_frame.pack(side="right", padx=10)
 
+        # ===== Zoom In (TOP) =====
+        self.zoom_in_btn = tk.Button(
+            self.zoom_frame,
+            text="Zoom +",
+            command=lambda: self.zoom(
+                1.1,
+                self.canvas.winfo_width() // 2,
+                self.canvas.winfo_height() // 2
+            ),
+            bg=self.bg_button,
+            fg=self.fg_button_text,
+            relief='solid',
+            activebackground=self.bg_button_hover
+        )
+        self.zoom_in_btn.pack(side="top", pady=2)
+
+        # ===== Zoom Out (BOTTOM) =====
         self.zoom_out_btn = tk.Button(
-                                     self.menubar, text="Zoom -",
-                                     command=lambda: self.zoom(0.9,self.canvas.winfo_width()//2,
-                                     self.canvas.winfo_height()//2))
-        self.zoom_out_btn.pack(side="left")
+            self.zoom_frame,
+            text="Zoom -",
+            command=lambda: self.zoom(
+                0.9,
+                self.canvas.winfo_width() // 2,
+                self.canvas.winfo_height() // 2
+            ),
+            bg=self.bg_button,
+            fg=self.fg_button_text,
+            relief='solid',
+            activebackground=self.bg_button_hover
+        )
+        self.zoom_out_btn.pack(side="top", pady=2)
 
         # ========= Canvas Configuration =========
         # ===== Canvas Container =====
@@ -559,14 +583,20 @@ class QKDGuiApp:
         return False
     # ====================== GET NODE ====================
     def get_node(self, x, y):
-        items = self.canvas.find_overlapping(x-5, y-5, x+5, y+5)
-
+        # scale-aware hit radius
+        hit_radius = max(5, int(10 * self.scale))
+        items = self.canvas.find_overlapping(
+            x - hit_radius,
+            y - hit_radius,
+            x + hit_radius,
+            y + hit_radius
+        )
         for item in items:
             for node in self.nodes:
                 if item == node["id"] or item == node["text_id"]:
                     return node
         return None
-    
+        
     # ============ Validate Input Entires ============
     def validate_float(self, value):
         if value == "":
@@ -591,6 +621,7 @@ class QKDGuiApp:
 if __name__ == "__main__":
     root = tk.Tk()
     app = QKDGuiApp(root)
+    print(type(app))
     root.mainloop()
     print("NODES CONFIGURATION")
     print(app.nodes)
