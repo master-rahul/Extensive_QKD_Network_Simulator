@@ -1,0 +1,15 @@
+2026-05-28 11:30:54 | INFO     | ============================================================
+2026-05-28 11:30:54 | INFO     | QKD Canvas Logger Started
+2026-05-28 11:30:54 | INFO     | ============================================================
+2026-05-28 11:30:54 | INFO     | Application started successfully
+2026-05-28 11:30:58 | INFO     | MODE_CHANGED | New Mode: add_qkd_node
+2026-05-28 11:30:58 | INFO     | NODE_ADDED | ID: node_1 | Type: qkd_node | Position: (321, 84)
+2026-05-28 11:31:05 | INFO     | MODE_CHANGED | New Mode: add_classical_node
+2026-05-28 11:31:06 | INFO     | NODE_ADDED | ID: node_2 | Type: classical_node | Position: (608, 111)
+2026-05-28 11:31:15 | INFO     | MODE_CHANGED | New Mode: add_classical_repeater
+2026-05-28 11:31:15 | INFO     | NODE_ADDED | ID: node_3 | Type: classical_repeater | Position: (312, 215)
+2026-05-28 11:31:22 | INFO     | MODE_CHANGED | New Mode: add_trusted_repeater_node
+2026-05-28 11:31:22 | INFO     | NODE_ADDED | ID: node_4 | Type: trusted_repeater_node | Position: (738, 282)
+2026-05-28 11:31:40 | INFO     | MODE_CHANGED | New Mode: add_hybrid_repeater
+2026-05-28 11:31:42 | INFO     | MODE_CHANGED | New Mode: add_hybrid_repeater
+2026-05-28 11:31:42 | INFO     | NODE_ADDED | ID: node_5 | Type: hybrid_repeater | Position: (308, 400)

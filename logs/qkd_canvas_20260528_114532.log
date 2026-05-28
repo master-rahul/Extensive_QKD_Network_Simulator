@@ -1,0 +1,10 @@
+2026-05-28 11:45:32 | INFO     | ============================================================
+2026-05-28 11:45:32 | INFO     | QKD Canvas Logger Started
+2026-05-28 11:45:32 | INFO     | ============================================================
+2026-05-28 11:45:32 | INFO     | Application started successfully
+2026-05-28 11:45:36 | INFO     | MODE_CHANGED | New Mode: add_qkd_node
+2026-05-28 11:45:37 | INFO     | NODE_ADDED | ID: node_1 | Type: qkd_node | Position: (58, 133)
+2026-05-28 11:45:38 | INFO     | MODE_CHANGED | New Mode: add_qkd_node
+2026-05-28 11:45:38 | INFO     | NODE_ADDED | ID: node_2 | Type: qkd_node | Position: (464, 176)
+2026-05-28 11:45:40 | INFO     | MODE_CHANGED | New Mode: link_classical_link
+2026-05-28 11:45:47 | WARNING  | WARNING | Link validation failed: Source must be a classical/hybrid node (got qkd_node)

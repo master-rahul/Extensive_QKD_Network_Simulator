@@ -1,0 +1,7 @@
+2026-05-28 11:14:34 | INFO     | ============================================================
+2026-05-28 11:14:34 | INFO     | QKD Canvas Logger Started
+2026-05-28 11:14:34 | INFO     | ============================================================
+2026-05-28 11:14:34 | INFO     | Application started successfully
+2026-05-28 11:14:35 | INFO     | MODE_CHANGED | New Mode: add_classical_node
+2026-05-28 11:14:36 | INFO     | MODE_CHANGED | New Mode: add_qkd_node
+2026-05-28 11:14:36 | INFO     | NODE_ADDED | ID: node_1 | Type: qkd_node | Position: (460, 126)

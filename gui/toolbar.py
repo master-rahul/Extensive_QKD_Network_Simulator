@@ -13,7 +13,7 @@ class Toolbar:
     
     def setup(self):
         # Left section - Title (fixed width 200)
-        left_section = tk.Frame(self.frame, bg="#e0e0e0", width=200)
+        left_section = tk.Frame(self.frame, bg="#e0e0e0", width=211)
         left_section.pack(side=tk.LEFT, fill=tk.Y)
         left_section.pack_propagate(False)
         

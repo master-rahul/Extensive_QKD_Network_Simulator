@@ -11,7 +11,7 @@ from left_panel import LeftPanel
 from canvas_area import CanvasArea
 from logger import CanvasLogger
 from properties_dialog import PropertiesDialog
-
+from link_validator import LinkValidator
 class QKDGuiApp:
     def __init__(self, root):
         self.root = root
@@ -29,6 +29,9 @@ class QKDGuiApp:
         # For link creation
         self.first_node = None  # First selected node for link
         self.link_color = None
+
+        # For link validation
+        self.link_validator = LinkValidator(self)
         
         self.nodes = []
         self.links = []
@@ -146,6 +149,13 @@ class QKDGuiApp:
     
     def create_link(self, source_id, target_id, link_type, color):
         """Create a link between two nodes"""
+        # Validate link
+        is_valid, message = self.link_validator.validate(source_id, target_id, link_type)
+        if not is_valid:
+            messagebox.showwarning("Invalid Link", message)
+            self.logger.log_warning(f"Link validation failed: {message}")
+            return
+
         self.link_counter += 1
         link_id = f"link_{self.link_counter}"
         

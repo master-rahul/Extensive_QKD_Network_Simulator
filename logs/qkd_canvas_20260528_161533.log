@@ -1,0 +1,139 @@
+2026-05-28 16:15:33 | INFO     | ============================================================
+2026-05-28 16:15:33 | INFO     | QKD Canvas Logger Started
+2026-05-28 16:15:33 | INFO     | ============================================================
+2026-05-28 16:15:33 | INFO     | Application started successfully
+2026-05-28 16:15:40 | INFO     | CANVAS_CLEARED | All nodes and links removed
+2026-05-28 16:15:40 | INFO     | NEW_TOPOLOGY | Fresh topology started
+2026-05-28 16:15:43 | INFO     | MODE_CHANGED | New Mode: add_qkd_node
+2026-05-28 16:15:43 | INFO     | NODE_ADDED | ID: node_1 | Type: qkd_node | Position: (212, 108)
+2026-05-28 16:15:44 | INFO     | MODE_CHANGED | New Mode: add_qkd_node
+2026-05-28 16:15:45 | INFO     | NODE_ADDED | ID: node_2 | Type: qkd_node | Position: (908, 97)
+2026-05-28 16:15:47 | INFO     | MODE_CHANGED | New Mode: add_qkd_node
+2026-05-28 16:15:49 | INFO     | NODE_ADDED | ID: node_3 | Type: qkd_node | Position: (190, 624)
+2026-05-28 16:15:51 | INFO     | MODE_CHANGED | New Mode: add_qkd_node
+2026-05-28 16:15:52 | INFO     | NODE_ADDED | ID: node_4 | Type: qkd_node | Position: (920, 610)
+2026-05-28 16:15:54 | INFO     | MODE_CHANGED | New Mode: add_classical_node
+2026-05-28 16:15:56 | INFO     | NODE_ADDED | ID: node_5 | Type: classical_node | Position: (294, 340)
+2026-05-28 16:15:58 | INFO     | MODE_CHANGED | New Mode: add_classical_node
+2026-05-28 16:15:59 | INFO     | NODE_ADDED | ID: node_6 | Type: classical_node | Position: (745, 343)
+2026-05-28 16:16:02 | INFO     | MODE_CHANGED | New Mode: add_classical_repeater
+2026-05-28 16:16:03 | INFO     | NODE_ADDED | ID: node_7 | Type: classical_repeater | Position: (551, 346)
+2026-05-28 16:16:07 | INFO     | MODE_CHANGED | New Mode: add_trusted_repeater_node
+2026-05-28 16:16:09 | WARNING  | WARNING | Node placement out of bounds at (540, 25)
+2026-05-28 16:16:12 | INFO     | MODE_CHANGED | New Mode: add_trusted_repeater_node
+2026-05-28 16:16:13 | INFO     | NODE_ADDED | ID: node_8 | Type: trusted_repeater_node | Position: (543, 34)
+2026-05-28 16:16:15 | DEBUG    | Canvas clicked at (537, 680)
+2026-05-28 16:16:16 | INFO     | MODE_CHANGED | New Mode: add_trusted_repeater_node
+2026-05-28 16:16:17 | INFO     | NODE_ADDED | ID: node_9 | Type: trusted_repeater_node | Position: (568, 666)
+2026-05-28 16:16:18 | DEBUG    | Canvas clicked at (344, 104)
+2026-05-28 16:16:19 | DEBUG    | Canvas clicked at (343, 99)
+2026-05-28 16:16:20 | INFO     | MODE_CHANGED | New Mode: add_trusted_repeater_node
+2026-05-28 16:16:21 | INFO     | NODE_ADDED | ID: node_10 | Type: trusted_repeater_node | Position: (385, 71)
+2026-05-28 16:16:22 | DEBUG    | Canvas clicked at (723, 70)
+2026-05-28 16:16:23 | INFO     | MODE_CHANGED | New Mode: add_trusted_repeater_node
+2026-05-28 16:16:24 | INFO     | NODE_ADDED | ID: node_11 | Type: trusted_repeater_node | Position: (741, 73)
+2026-05-28 16:16:26 | INFO     | MODE_CHANGED | New Mode: add_trusted_repeater_node
+2026-05-28 16:16:28 | INFO     | NODE_ADDED | ID: node_12 | Type: trusted_repeater_node | Position: (407, 230)
+2026-05-28 16:16:30 | INFO     | MODE_CHANGED | New Mode: add_trusted_repeater_node
+2026-05-28 16:16:31 | INFO     | NODE_ADDED | ID: node_13 | Type: trusted_repeater_node | Position: (726, 486)
+2026-05-28 16:16:56 | INFO     | MODE_CHANGED | New Mode: add_hybrid_repeater
+2026-05-28 16:16:57 | INFO     | NODE_ADDED | ID: node_14 | Type: hybrid_repeater | Position: (128, 362)
+2026-05-28 16:16:59 | INFO     | MODE_CHANGED | New Mode: add_hybrid_repeater
+2026-05-28 16:17:00 | INFO     | NODE_ADDED | ID: node_15 | Type: hybrid_repeater | Position: (961, 358)
+2026-05-28 16:17:03 | INFO     | MODE_CHANGED | New Mode: link_classical_link
+2026-05-28 16:17:06 | INFO     | LINK_ADDED | ID: link_1 | Type: classical_link | Source: node_5 | Target: node_7
+2026-05-28 16:17:07 | DEBUG    | Canvas clicked at (536, 348)
+2026-05-28 16:17:08 | DEBUG    | Canvas clicked at (733, 341)
+2026-05-28 16:17:08 | INFO     | MODE_CHANGED | New Mode: link_classical_link
+2026-05-28 16:17:10 | INFO     | LINK_ADDED | ID: link_2 | Type: classical_link | Source: node_7 | Target: node_6
+2026-05-28 16:17:10 | DEBUG    | Canvas clicked at (743, 339)
+2026-05-28 16:17:11 | DEBUG    | Canvas clicked at (556, 343)
+2026-05-28 16:17:13 | INFO     | MODE_CHANGED | New Mode: link_classical_link
+2026-05-28 16:17:16 | WARNING  | WARNING | Link validation failed: A classical link already exists between these nodes
+2026-05-28 16:17:18 | INFO     | MODE_CHANGED | New Mode: link_classical_link
+2026-05-28 16:17:23 | WARNING  | WARNING | Link validation failed: A classical link already exists between these nodes
+2026-05-28 16:17:27 | INFO     | MODE_CHANGED | New Mode: link_quantum_link
+2026-05-28 16:17:29 | INFO     | LINK_ADDED | ID: link_3 | Type: quantum_link | Source: node_1 | Target: node_3
+2026-05-28 16:17:32 | INFO     | MODE_CHANGED | New Mode: link_quantum_link
+2026-05-28 16:17:36 | WARNING  | WARNING | Link validation failed: A quantum link already exists between these nodes
+2026-05-28 16:17:39 | INFO     | MODE_CHANGED | New Mode: link_hybrid_link
+2026-05-28 16:18:36 | INFO     | MODE_CHANGED | New Mode: link_hybrid_link
+2026-05-28 16:18:40 | INFO     | LINK_ADDED | ID: link_4 | Type: hybrid_link | Source: node_14 | Target: node_13
+2026-05-28 16:18:41 | DEBUG    | Canvas clicked at (586, 677)
+2026-05-28 16:18:43 | INFO     | MODE_CHANGED | New Mode: link_quantum_link
+2026-05-28 16:18:44 | INFO     | LINK_ADDED | ID: link_5 | Type: quantum_link | Source: node_9 | Target: node_14
+2026-05-28 16:18:46 | DEBUG    | Canvas clicked at (560, 637)
+2026-05-28 16:18:46 | DEBUG    | Canvas clicked at (530, 353)
+2026-05-28 16:19:36 | INFO     | MODE_CHANGED | New Mode: add_trusted_repeater_node
+2026-05-28 16:19:40 | INFO     | MODE_CHANGED | New Mode: add_trusted_repeater_node
+2026-05-28 16:19:46 | INFO     | MODE_CHANGED | New Mode: link_classical_link
+2026-05-28 16:19:50 | WARNING  | WARNING | Link validation failed: Source must be a classical/hybrid node (got trusted_repeater_node)
+2026-05-28 16:19:51 | INFO     | MODE_CHANGED | New Mode: link_hybrid_link
+2026-05-28 16:19:52 | INFO     | LINK_ADDED | ID: link_6 | Type: hybrid_link | Source: node_14 | Target: node_10
+2026-05-28 16:19:55 | INFO     | MODE_CHANGED | New Mode: link_classical_link
+2026-05-28 16:19:59 | WARNING  | WARNING | Link validation failed: Source must be a classical/hybrid node (got trusted_repeater_node)
+2026-05-28 16:20:06 | INFO     | MODE_CHANGED | New Mode: link_hybrid_link
+2026-05-28 16:20:08 | DEBUG    | Canvas clicked at (734, 77)
+2026-05-28 16:20:09 | INFO     | MODE_CHANGED | New Mode: link_hybrid_link
+2026-05-28 16:20:18 | WARNING  | WARNING | Link validation failed: At least one node must support hybrid links
+2026-05-28 16:20:19 | INFO     | MODE_CHANGED | New Mode: link_hybrid_link
+2026-05-28 16:20:22 | WARNING  | WARNING | Link validation failed: At least one node must support hybrid links
+2026-05-28 16:20:23 | INFO     | MODE_CHANGED | New Mode: link_quantum_link
+2026-05-28 16:20:25 | INFO     | LINK_ADDED | ID: link_7 | Type: quantum_link | Source: node_8 | Target: node_11
+2026-05-28 16:20:26 | INFO     | MODE_CHANGED | New Mode: link_quantum_link
+2026-05-28 16:20:29 | INFO     | LINK_ADDED | ID: link_8 | Type: quantum_link | Source: node_8 | Target: node_10
+2026-05-28 16:20:35 | INFO     | UNDO | Restored previous state
+2026-05-28 16:20:36 | INFO     | UNDO | Restored previous state
+2026-05-28 16:20:36 | INFO     | UNDO | Restored previous state
+2026-05-28 16:20:36 | INFO     | UNDO | Restored previous state
+2026-05-28 16:20:37 | INFO     | REDO | Restored state
+2026-05-28 16:20:37 | INFO     | REDO | Restored state
+2026-05-28 16:20:37 | INFO     | REDO | Restored state
+2026-05-28 16:20:37 | INFO     | REDO | Restored state
+2026-05-28 16:20:38 | INFO     | UNDO | Restored previous state
+2026-05-28 16:20:39 | INFO     | UNDO | Restored previous state
+2026-05-28 16:20:39 | INFO     | UNDO | Restored previous state
+2026-05-28 16:20:39 | INFO     | UNDO | Restored previous state
+2026-05-28 16:20:39 | INFO     | UNDO | Restored previous state
+2026-05-28 16:20:40 | INFO     | UNDO | Restored previous state
+2026-05-28 16:20:40 | INFO     | UNDO | Restored previous state
+2026-05-28 16:20:40 | INFO     | UNDO | Restored previous state
+2026-05-28 16:20:40 | INFO     | UNDO | Restored previous state
+2026-05-28 16:20:42 | INFO     | REDO | Restored state
+2026-05-28 16:20:42 | INFO     | REDO | Restored state
+2026-05-28 16:20:42 | INFO     | REDO | Restored state
+2026-05-28 16:20:43 | INFO     | REDO | Restored state
+2026-05-28 16:20:43 | INFO     | REDO | Restored state
+2026-05-28 16:20:43 | INFO     | REDO | Restored state
+2026-05-28 16:20:43 | INFO     | REDO | Restored state
+2026-05-28 16:20:44 | INFO     | REDO | Restored state
+2026-05-28 16:20:44 | INFO     | REDO | Restored state
+2026-05-28 16:21:07 | DEBUG    | Canvas clicked at (372, 393)
+2026-05-28 16:22:36 | INFO     | MODE_CHANGED | New Mode: add_classical_repeater
+2026-05-28 16:22:36 | INFO     | MODE_CHANGED | New Mode: link_quantum_link
+2026-05-28 16:22:37 | INFO     | MODE_CHANGED | New Mode: link_classical_link
+2026-05-28 16:22:37 | INFO     | MODE_CHANGED | New Mode: link_hybrid_link
+2026-05-28 16:22:39 | DEBUG    | Canvas clicked at (542, 50)
+2026-05-28 16:22:40 | DEBUG    | Canvas clicked at (428, 242)
+2026-05-28 16:22:41 | INFO     | MODE_CHANGED | New Mode: link_hybrid_link
+2026-05-28 16:22:43 | WARNING  | WARNING | Link validation failed: At least one node must support hybrid links
+2026-05-28 16:22:46 | INFO     | MODE_CHANGED | New Mode: link_quantum_link
+2026-05-28 16:22:48 | INFO     | LINK_ADDED | ID: link_9 | Type: quantum_link | Source: node_12 | Target: node_8
+2026-05-28 16:22:49 | DEBUG    | Canvas clicked at (424, 241)
+2026-05-28 16:22:49 | DEBUG    | Canvas clicked at (675, 304)
+2026-05-28 16:22:50 | INFO     | MODE_CHANGED | New Mode: link_quantum_link
+2026-05-28 16:22:52 | INFO     | LINK_ADDED | ID: link_10 | Type: quantum_link | Source: node_12 | Target: node_2
+2026-05-28 16:22:54 | INFO     | MODE_CHANGED | New Mode: link_quantum_link
+2026-05-28 16:22:56 | INFO     | LINK_ADDED | ID: link_11 | Type: quantum_link | Source: node_2 | Target: node_4
+2026-05-28 16:22:58 | INFO     | MODE_CHANGED | New Mode: link_classical_link
+2026-05-28 16:23:00 | WARNING  | WARNING | Link validation failed: Source must be a classical/hybrid node (got qkd_node)
+2026-05-28 16:23:01 | INFO     | MODE_CHANGED | New Mode: link_hybrid_link
+2026-05-28 16:23:03 | INFO     | LINK_ADDED | ID: link_12 | Type: hybrid_link | Source: node_3 | Target: node_4
+2026-05-28 16:23:04 | INFO     | MODE_CHANGED | New Mode: link_classical_link
+2026-05-28 16:23:05 | INFO     | MODE_CHANGED | New Mode: link_quantum_link
+2026-05-28 16:23:06 | INFO     | LINK_ADDED | ID: link_13 | Type: quantum_link | Source: node_3 | Target: node_4
+2026-05-28 16:23:08 | INFO     | MODE_CHANGED | New Mode: link_classical_link
+2026-05-28 16:23:10 | DEBUG    | Canvas clicked at (938, 603)
+2026-05-28 16:23:11 | INFO     | MODE_CHANGED | New Mode: link_classical_link
+2026-05-28 16:23:14 | WARNING  | WARNING | Link validation failed: Source must be a classical/hybrid node (got qkd_node)
+2026-05-28 16:23:20 | INFO     | MODE_CHANGED | New Mode: link_classical_link
