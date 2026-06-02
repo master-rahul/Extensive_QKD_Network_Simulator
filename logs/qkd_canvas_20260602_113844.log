@@ -1,0 +1,93 @@
+2026-06-02 11:38:44 | INFO     | ============================================================
+2026-06-02 11:38:44 | INFO     | QKD Canvas Logger Started
+2026-06-02 11:38:44 | INFO     | ============================================================
+2026-06-02 11:38:44 | INFO     | Application started successfully
+2026-06-02 11:38:53 | INFO     | CANVAS_CLEARED | All nodes and links removed
+2026-06-02 11:38:53 | INFO     | NODE_ADDED | ID: node_2 | Type: qkd_node | Position: (218, 302)
+2026-06-02 11:38:53 | INFO     | NODE_ADDED | ID: node_3 | Type: qkd_node | Position: (751, 85)
+2026-06-02 11:38:53 | INFO     | NODE_ADDED | ID: node_4 | Type: classical_repeater | Position: (422, 362)
+2026-06-02 11:38:53 | INFO     | NODE_ADDED | ID: node_5 | Type: classical_node | Position: (303, 739)
+2026-06-02 11:38:53 | INFO     | NODE_ADDED | ID: node_6 | Type: classical_node | Position: (1142, 541)
+2026-06-02 11:38:53 | INFO     | NODE_ADDED | ID: node_7 | Type: classical_repeater | Position: (683, 315)
+2026-06-02 11:38:53 | INFO     | NODE_ADDED | ID: node_8 | Type: hybrid_repeater | Position: (443, 101)
+2026-06-02 11:38:53 | INFO     | NODE_ADDED | ID: node_9 | Type: qkd_node | Position: (1073, 216)
+2026-06-02 11:38:53 | INFO     | NODE_ADDED | ID: node_10 | Type: qkd_node | Position: (915, 796)
+2026-06-02 11:38:53 | INFO     | NODE_ADDED | ID: node_11 | Type: trusted_repeater_node | Position: (939, 75)
+2026-06-02 11:38:53 | INFO     | NODE_ADDED | ID: node_12 | Type: hybrid_repeater | Position: (656, 722)
+2026-06-02 11:38:53 | INFO     | TOPOLOGY_LOADED | File: /Users/master/Downloads/new_qkd.qkd | Nodes: 0 | Links: 0
+2026-06-02 11:41:43 | DEBUG    | Canvas clicked at (1142, 533)
+2026-06-02 11:41:44 | INFO     | MODE_CHANGED | New Mode: select
+2026-06-02 11:41:48 | INFO     | NODE_MOVED | ID: node_6 | Final Position: (1215, 527)
+2026-06-02 11:41:49 | INFO     | NODE_MOVED | ID: node_6 | Final Position: (1380, 491)
+2026-06-02 11:41:49 | DEBUG    | Canvas clicked at (1190, 458)
+2026-06-02 11:41:50 | DEBUG    | Canvas clicked at (1190, 458)
+2026-06-02 11:41:54 | INFO     | NODE_MOVED | ID: node_7 | Final Position: (703, 351)
+2026-06-02 11:41:56 | INFO     | NODE_MOVED | ID: node_7 | Final Position: (398, 206)
+2026-06-02 11:41:57 | INFO     | NODE_MOVED | ID: node_7 | Final Position: (430, 252)
+2026-06-02 11:42:00 | INFO     | NODE_MOVED | ID: node_2 | Final Position: (308, 456)
+2026-06-02 11:42:03 | INFO     | NODE_MOVED | ID: node_6 | Final Position: (1095, 307)
+2026-06-02 11:42:04 | INFO     | UNDO | Restored previous state
+2026-06-02 11:42:05 | INFO     | UNDO | Restored previous state
+2026-06-02 11:42:06 | INFO     | UNDO | Restored previous state
+2026-06-02 11:42:06 | INFO     | UNDO | Restored previous state
+2026-06-02 11:42:06 | INFO     | UNDO | Restored previous state
+2026-06-02 11:42:07 | INFO     | UNDO | Restored previous state
+2026-06-02 11:42:07 | INFO     | UNDO | Restored previous state
+2026-06-02 11:42:07 | INFO     | UNDO | Restored previous state
+2026-06-02 11:42:09 | INFO     | REDO | Restored state
+2026-06-02 11:42:09 | INFO     | REDO | Restored state
+2026-06-02 11:42:09 | INFO     | REDO | Restored state
+2026-06-02 11:42:09 | INFO     | REDO | Restored state
+2026-06-02 11:42:09 | INFO     | REDO | Restored state
+2026-06-02 11:42:10 | INFO     | REDO | Restored state
+2026-06-02 11:42:10 | INFO     | REDO | Restored state
+2026-06-02 11:42:10 | INFO     | REDO | Restored state
+2026-06-02 11:42:14 | INFO     | TOPOLOGY_SAVED | File: /Users/master/Downloads/new_qkd.qkd | Nodes: 0 | Links: 0
+2026-06-02 11:42:20 | INFO     | CANVAS_CLEARED | All nodes and links removed
+2026-06-02 11:42:20 | INFO     | NODE_ADDED | ID: node_3 | Type: qkd_node | Position: (308, 456)
+2026-06-02 11:42:20 | INFO     | NODE_ADDED | ID: node_4 | Type: qkd_node | Position: (751, 85)
+2026-06-02 11:42:20 | INFO     | NODE_ADDED | ID: node_5 | Type: classical_repeater | Position: (422, 362)
+2026-06-02 11:42:20 | INFO     | NODE_ADDED | ID: node_6 | Type: classical_node | Position: (303, 739)
+2026-06-02 11:42:20 | INFO     | NODE_ADDED | ID: node_7 | Type: classical_node | Position: (1095, 307)
+2026-06-02 11:42:20 | INFO     | NODE_ADDED | ID: node_8 | Type: classical_repeater | Position: (430, 252)
+2026-06-02 11:42:20 | INFO     | NODE_ADDED | ID: node_9 | Type: hybrid_repeater | Position: (443, 101)
+2026-06-02 11:42:20 | INFO     | NODE_ADDED | ID: node_10 | Type: qkd_node | Position: (1073, 216)
+2026-06-02 11:42:20 | INFO     | NODE_ADDED | ID: node_11 | Type: qkd_node | Position: (915, 796)
+2026-06-02 11:42:20 | INFO     | NODE_ADDED | ID: node_12 | Type: trusted_repeater_node | Position: (939, 75)
+2026-06-02 11:42:20 | INFO     | NODE_ADDED | ID: node_13 | Type: hybrid_repeater | Position: (656, 722)
+2026-06-02 11:42:20 | INFO     | TOPOLOGY_LOADED | File: /Users/master/Downloads/new_qkd.qkd | Nodes: 0 | Links: 0
+2026-06-02 11:42:22 | INFO     | NODE_MOVED | ID: node_5 | Final Position: (1108, 513)
+2026-06-02 11:42:26 | INFO     | NODE_MOVED | ID: node_4 | Final Position: (662, 69)
+2026-06-02 11:42:32 | INFO     | CANVAS_CLEARED | All nodes and links removed
+2026-06-02 11:42:32 | INFO     | NODE_ADDED | ID: node_3 | Type: qkd_node | Position: (308, 456)
+2026-06-02 11:42:32 | INFO     | NODE_ADDED | ID: node_4 | Type: qkd_node | Position: (751, 85)
+2026-06-02 11:42:32 | INFO     | NODE_ADDED | ID: node_5 | Type: classical_repeater | Position: (422, 362)
+2026-06-02 11:42:32 | INFO     | NODE_ADDED | ID: node_6 | Type: classical_node | Position: (303, 739)
+2026-06-02 11:42:32 | INFO     | NODE_ADDED | ID: node_7 | Type: classical_node | Position: (1095, 307)
+2026-06-02 11:42:32 | INFO     | NODE_ADDED | ID: node_8 | Type: classical_repeater | Position: (430, 252)
+2026-06-02 11:42:32 | INFO     | NODE_ADDED | ID: node_9 | Type: hybrid_repeater | Position: (443, 101)
+2026-06-02 11:42:32 | INFO     | NODE_ADDED | ID: node_10 | Type: qkd_node | Position: (1073, 216)
+2026-06-02 11:42:32 | INFO     | NODE_ADDED | ID: node_11 | Type: qkd_node | Position: (915, 796)
+2026-06-02 11:42:32 | INFO     | NODE_ADDED | ID: node_12 | Type: trusted_repeater_node | Position: (939, 75)
+2026-06-02 11:42:32 | INFO     | NODE_ADDED | ID: node_13 | Type: hybrid_repeater | Position: (656, 722)
+2026-06-02 11:42:32 | INFO     | TOPOLOGY_LOADED | File: /Users/master/Downloads/new_qkd.qkd | Nodes: 0 | Links: 0
+2026-06-02 11:42:41 | INFO     | CANVAS_CLEARED | All nodes and links removed
+2026-06-02 11:42:41 | INFO     | NODE_ADDED | ID: node_2 | Type: qkd_node | Position: (566, 94)
+2026-06-02 11:42:41 | INFO     | NODE_ADDED | ID: node_3 | Type: qkd_node | Position: (752, 150)
+2026-06-02 11:42:41 | INFO     | NODE_ADDED | ID: node_4 | Type: classical_node | Position: (167, 238)
+2026-06-02 11:42:41 | INFO     | NODE_ADDED | ID: node_5 | Type: classical_node | Position: (882, 256)
+2026-06-02 11:42:41 | INFO     | NODE_ADDED | ID: node_6 | Type: hybrid_repeater | Position: (699, 547)
+2026-06-02 11:42:41 | INFO     | NODE_ADDED | ID: node_7 | Type: hybrid_repeater | Position: (205, 439)
+2026-06-02 11:42:41 | INFO     | NODE_ADDED | ID: node_8 | Type: classical_repeater | Position: (356, 85)
+2026-06-02 11:42:41 | INFO     | NODE_ADDED | ID: node_9 | Type: qkd_node | Position: (464, 556)
+2026-06-02 11:42:41 | INFO     | TOPOLOGY_LOADED | File: /Users/master/Downloads/new_top.qkd | Nodes: 0 | Links: 0
+2026-06-02 11:42:44 | INFO     | NODE_MOVED | ID: node_3 | Final Position: (993, 431)
+2026-06-02 11:42:47 | INFO     | NODE_MOVED | ID: node_5 | Final Position: (1074, 198)
+2026-06-02 11:42:49 | INFO     | NODE_MOVED | ID: node_2 | Final Position: (1028, 73)
+2026-06-02 11:42:50 | INFO     | NODE_MOVED | ID: node_5 | Final Position: (1187, 294)
+2026-06-02 11:42:55 | INFO     | NODE_MOVED | ID: node_8 | Final Position: (569, 131)
+2026-06-02 11:42:57 | INFO     | NODE_MOVED | ID: node_4 | Final Position: (513, 251)
+2026-06-02 11:42:58 | INFO     | NODE_MOVED | ID: node_6 | Final Position: (749, 708)
+2026-06-02 11:42:59 | INFO     | NODE_MOVED | ID: node_3 | Final Position: (1147, 641)
+2026-06-02 11:43:00 | INFO     | NODE_MOVED | ID: node_5 | Final Position: (1204, 441)
+2026-06-02 11:43:02 | INFO     | NODE_MOVED | ID: node_8 | Final Position: (668, 87)
