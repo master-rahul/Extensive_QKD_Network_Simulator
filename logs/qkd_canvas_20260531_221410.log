@@ -1,0 +1,128 @@
+2026-05-31 22:14:10 | INFO     | ============================================================
+2026-05-31 22:14:10 | INFO     | QKD Canvas Logger Started
+2026-05-31 22:14:10 | INFO     | ============================================================
+2026-05-31 22:14:10 | INFO     | Application started successfully
+2026-05-31 22:14:23 | INFO     | MODE_CHANGED | New Mode: add_qkd_node
+2026-05-31 22:14:23 | INFO     | NODE_ADDED | ID: node_1 | Type: qkd_node | Position: (244, 181)
+2026-05-31 22:14:25 | INFO     | MODE_CHANGED | New Mode: add_qkd_node
+2026-05-31 22:14:26 | INFO     | NODE_ADDED | ID: node_2 | Type: qkd_node | Position: (630, 169)
+2026-05-31 22:14:27 | INFO     | MODE_CHANGED | New Mode: add_classical_repeater
+2026-05-31 22:14:28 | INFO     | NODE_ADDED | ID: node_3 | Type: classical_repeater | Position: (375, 513)
+2026-05-31 22:14:29 | INFO     | MODE_CHANGED | New Mode: add_classical_node
+2026-05-31 22:14:30 | INFO     | NODE_ADDED | ID: node_4 | Type: classical_node | Position: (192, 638)
+2026-05-31 22:14:33 | INFO     | MODE_CHANGED | New Mode: add_classical_node
+2026-05-31 22:14:34 | INFO     | NODE_ADDED | ID: node_5 | Type: classical_node | Position: (937, 380)
+2026-05-31 22:14:35 | INFO     | MODE_CHANGED | New Mode: add_classical_repeater
+2026-05-31 22:14:36 | INFO     | NODE_ADDED | ID: node_6 | Type: classical_repeater | Position: (640, 514)
+2026-05-31 22:14:37 | INFO     | MODE_CHANGED | New Mode: add_hybrid_repeater
+2026-05-31 22:14:38 | INFO     | NODE_ADDED | ID: node_7 | Type: hybrid_repeater | Position: (449, 195)
+2026-05-31 22:14:42 | INFO     | MODE_CHANGED | New Mode: add_qkd_node
+2026-05-31 22:14:42 | INFO     | NODE_ADDED | ID: node_8 | Type: qkd_node | Position: (1016, 131)
+2026-05-31 22:14:44 | INFO     | MODE_CHANGED | New Mode: add_qkd_node
+2026-05-31 22:14:45 | INFO     | NODE_ADDED | ID: node_9 | Type: qkd_node | Position: (915, 796)
+2026-05-31 22:14:47 | INFO     | MODE_CHANGED | New Mode: add_classical_node
+2026-05-31 22:14:50 | INFO     | MODE_CHANGED | New Mode: add_hybrid_repeater
+2026-05-31 22:14:51 | INFO     | MODE_CHANGED | New Mode: add_trusted_repeater_node
+2026-05-31 22:14:54 | INFO     | NODE_ADDED | ID: node_10 | Type: trusted_repeater_node | Position: (809, 192)
+2026-05-31 22:14:56 | INFO     | MODE_CHANGED | New Mode: link_classical_link
+2026-05-31 22:14:59 | WARNING  | WARNING | Link validation failed: Source must be a classical/hybrid node (got qkd_node)
+2026-05-31 22:15:01 | INFO     | MODE_CHANGED | New Mode: link_quantum_link
+2026-05-31 22:15:04 | INFO     | LINK_ADDED | ID: link_1 | Type: quantum_link | Source: node_1 | Target: node_7
+2026-05-31 22:15:06 | INFO     | MODE_CHANGED | New Mode: link_quantum_link
+2026-05-31 22:15:07 | INFO     | LINK_ADDED | ID: link_2 | Type: quantum_link | Source: node_7 | Target: node_2
+2026-05-31 22:15:09 | INFO     | MODE_CHANGED | New Mode: link_hybrid_link
+2026-05-31 22:15:12 | INFO     | MODE_CHANGED | New Mode: link_quantum_link
+2026-05-31 22:15:13 | INFO     | LINK_ADDED | ID: link_3 | Type: quantum_link | Source: node_2 | Target: node_10
+2026-05-31 22:15:14 | INFO     | MODE_CHANGED | New Mode: link_quantum_link
+2026-05-31 22:15:16 | INFO     | LINK_ADDED | ID: link_4 | Type: quantum_link | Source: node_10 | Target: node_8
+2026-05-31 22:15:17 | INFO     | MODE_CHANGED | New Mode: link_hybrid_link
+2026-05-31 22:15:19 | INFO     | LINK_ADDED | ID: link_5 | Type: hybrid_link | Source: node_1 | Target: node_7
+2026-05-31 22:15:20 | INFO     | MODE_CHANGED | New Mode: link_hybrid_link
+2026-05-31 22:15:21 | INFO     | LINK_ADDED | ID: link_6 | Type: hybrid_link | Source: node_7 | Target: node_2
+2026-05-31 22:15:33 | INFO     | MODE_CHANGED | New Mode: link_quantum_link
+2026-05-31 22:15:34 | INFO     | LINK_ADDED | ID: link_7 | Type: quantum_link | Source: node_9 | Target: node_10
+2026-05-31 22:15:36 | INFO     | MODE_CHANGED | New Mode: link_hybrid_link
+2026-05-31 22:15:39 | INFO     | LINK_ADDED | ID: link_8 | Type: hybrid_link | Source: node_9 | Target: node_7
+2026-05-31 22:15:44 | DEBUG    | Canvas clicked at (454, 198)
+2026-05-31 22:15:46 | INFO     | MODE_CHANGED | New Mode: link_hybrid_link
+2026-05-31 22:15:49 | WARNING  | WARNING | Link validation failed: A hybrid link already exists between these nodes
+2026-05-31 22:16:09 | INFO     | MODE_CHANGED | New Mode: link_classical_link
+2026-05-31 22:16:11 | INFO     | LINK_ADDED | ID: link_9 | Type: classical_link | Source: node_4 | Target: node_3
+2026-05-31 22:16:12 | INFO     | MODE_CHANGED | New Mode: link_classical_link
+2026-05-31 22:16:14 | INFO     | LINK_ADDED | ID: link_10 | Type: classical_link | Source: node_3 | Target: node_6
+2026-05-31 22:16:15 | INFO     | MODE_CHANGED | New Mode: link_classical_link
+2026-05-31 22:16:16 | INFO     | LINK_ADDED | ID: link_11 | Type: classical_link | Source: node_6 | Target: node_5
+2026-05-31 22:16:18 | INFO     | MODE_CHANGED | New Mode: link_hybrid_link
+2026-05-31 22:16:19 | INFO     | LINK_ADDED | ID: link_12 | Type: hybrid_link | Source: node_5 | Target: node_6
+2026-05-31 22:16:21 | INFO     | MODE_CHANGED | New Mode: link_hybrid_link
+2026-05-31 22:16:22 | INFO     | LINK_ADDED | ID: link_13 | Type: hybrid_link | Source: node_6 | Target: node_3
+2026-05-31 22:16:23 | INFO     | MODE_CHANGED | New Mode: link_hybrid_link
+2026-05-31 22:16:25 | INFO     | LINK_ADDED | ID: link_14 | Type: hybrid_link | Source: node_3 | Target: node_4
+2026-05-31 22:16:39 | INFO     | MODE_CHANGED | New Mode: add_hybrid_repeater
+2026-05-31 22:16:42 | INFO     | NODE_ADDED | ID: node_11 | Type: hybrid_repeater | Position: (717, 384)
+2026-05-31 22:16:45 | INFO     | MODE_CHANGED | New Mode: link_hybrid_link
+2026-05-31 22:16:47 | INFO     | LINK_ADDED | ID: link_15 | Type: hybrid_link | Source: node_9 | Target: node_11
+2026-05-31 22:16:50 | INFO     | MODE_CHANGED | New Mode: link_quantum_link
+2026-05-31 22:16:51 | INFO     | LINK_ADDED | ID: link_16 | Type: quantum_link | Source: node_8 | Target: node_11
+2026-05-31 22:16:55 | INFO     | MODE_CHANGED | New Mode: link_hybrid_link
+2026-05-31 22:16:57 | INFO     | LINK_ADDED | ID: link_17 | Type: hybrid_link | Source: node_11 | Target: node_1
+2026-05-31 22:17:02 | INFO     | MODE_CHANGED | New Mode: link_quantum_link
+2026-05-31 22:17:04 | INFO     | LINK_ADDED | ID: link_18 | Type: quantum_link | Source: node_2 | Target: node_9
+2026-05-31 22:17:08 | INFO     | MODE_CHANGED | New Mode: select
+2026-05-31 22:17:10 | INFO     | NODE_MOVED | ID: node_1 | Final Position: (218, 302)
+2026-05-31 22:17:11 | INFO     | NODE_MOVED | ID: node_7 | Final Position: (444, 101)
+2026-05-31 22:17:12 | INFO     | NODE_MOVED | ID: node_2 | Final Position: (751, 85)
+2026-05-31 22:17:13 | INFO     | NODE_MOVED | ID: node_10 | Final Position: (939, 75)
+2026-05-31 22:17:14 | INFO     | NODE_MOVED | ID: node_8 | Final Position: (1073, 216)
+2026-05-31 22:17:15 | INFO     | NODE_MOVED | ID: node_11 | Final Position: (656, 722)
+2026-05-31 22:17:17 | INFO     | NODE_MOVED | ID: node_6 | Final Position: (496, 353)
+2026-05-31 22:17:19 | INFO     | NODE_MOVED | ID: node_6 | Final Position: (608, 529)
+2026-05-31 22:17:19 | DEBUG    | Canvas clicked at (958, 396)
+2026-05-31 22:17:21 | INFO     | NODE_MOVED | ID: node_5 | Final Position: (1142, 541)
+2026-05-31 22:17:23 | INFO     | NODE_MOVED | ID: node_3 | Final Position: (422, 362)
+2026-05-31 22:17:24 | INFO     | NODE_MOVED | ID: node_6 | Final Position: (683, 315)
+2026-05-31 22:17:26 | INFO     | NODE_MOVED | ID: node_4 | Final Position: (303, 739)
+2026-06-01 12:03:46 | INFO     | NODE_MOVED | ID: node_7 | Final Position: (443, 101)
+2026-06-01 12:04:15 | INFO     | TOPOLOGY_SAVED | File: /Users/master/Downloads/new_qkd.qkd | Nodes: 0 | Links: 0
+2026-06-01 12:04:44 | INFO     | TOPOLOGY_SAVED | File: /Users/master/Downloads/new_qkd.qkd | Nodes: 0 | Links: 0
+2026-06-01 12:04:52 | INFO     | CANVAS_CLEARED | All nodes and links removed
+2026-06-01 12:04:52 | INFO     | NODE_ADDED | ID: node_2 | Type: qkd_node | Position: (272, 129)
+2026-06-01 12:04:52 | INFO     | NODE_ADDED | ID: node_3 | Type: qkd_node | Position: (846, 323)
+2026-06-01 12:04:52 | INFO     | TOPOLOGY_LOADED | File: /Users/master/Downloads/hello.qkd | Nodes: 0 | Links: 0
+2026-06-01 12:04:57 | INFO     | TOPOLOGY_SAVED | File: /Users/master/Downloads/hello.qkd | Nodes: 0 | Links: 0
+2026-06-01 12:05:03 | INFO     | CANVAS_CLEARED | All nodes and links removed
+2026-06-01 12:05:03 | INFO     | NODE_ADDED | ID: node_2 | Type: qkd_node | Position: (801, 96)
+2026-06-01 12:05:03 | INFO     | NODE_ADDED | ID: node_3 | Type: qkd_node | Position: (539, 116)
+2026-06-01 12:05:03 | INFO     | NODE_ADDED | ID: node_4 | Type: trusted_repeater_node | Position: (182, 261)
+2026-06-01 12:05:03 | INFO     | NODE_ADDED | ID: node_5 | Type: hybrid_repeater | Position: (763, 315)
+2026-06-01 12:05:03 | INFO     | TOPOLOGY_LOADED | File: /Users/master/Downloads/jhhhhhhh.qkd | Nodes: 0 | Links: 0
+2026-06-01 12:05:31 | INFO     | CANVAS_CLEARED | All nodes and links removed
+2026-06-01 12:05:31 | INFO     | NODE_ADDED | ID: node_2 | Type: qkd_node | Position: (159, 144)
+2026-06-01 12:05:31 | INFO     | NODE_ADDED | ID: node_3 | Type: classical_repeater | Position: (397, 196)
+2026-06-01 12:05:31 | INFO     | NODE_ADDED | ID: node_4 | Type: trusted_repeater_node | Position: (373, 268)
+2026-06-01 12:05:31 | INFO     | NODE_ADDED | ID: node_5 | Type: qkd_node | Position: (390, 95)
+2026-06-01 12:05:31 | INFO     | TOPOLOGY_LOADED | File: /Users/master/Downloads/last.qkd | Nodes: 0 | Links: 0
+2026-06-01 12:05:37 | INFO     | TOPOLOGY_SAVED | File: /Users/master/Downloads/last.qkd | Nodes: 0 | Links: 0
+2026-06-01 12:05:48 | INFO     | CANVAS_CLEARED | All nodes and links removed
+2026-06-01 12:05:48 | INFO     | NODE_ADDED | ID: node_2 | Type: qkd_node | Position: (275, 150)
+2026-06-01 12:05:48 | INFO     | NODE_ADDED | ID: node_3 | Type: trusted_repeater_node | Position: (731, 272)
+2026-06-01 12:05:48 | INFO     | NODE_ADDED | ID: node_4 | Type: hybrid_repeater | Position: (313, 457)
+2026-06-01 12:05:48 | INFO     | NODE_ADDED | ID: node_5 | Type: qkd_node | Position: (553, 110)
+2026-06-01 12:05:48 | INFO     | TOPOLOGY_LOADED | File: /Users/master/Downloads/hello1111.qkd | Nodes: 0 | Links: 0
+2026-06-01 12:05:53 | INFO     | TOPOLOGY_SAVED | File: /Users/master/Downloads/hello1111.qkd | Nodes: 0 | Links: 0
+2026-06-01 12:06:03 | INFO     | CANVAS_CLEARED | All nodes and links removed
+2026-06-01 12:06:03 | INFO     | NODE_ADDED | ID: node_2 | Type: qkd_node | Position: (300, 146)
+2026-06-01 12:06:03 | INFO     | NODE_ADDED | ID: node_3 | Type: trusted_repeater_node | Position: (514, 322)
+2026-06-01 12:06:03 | INFO     | NODE_ADDED | ID: node_4 | Type: hybrid_repeater | Position: (670, 175)
+2026-06-01 12:06:03 | INFO     | NODE_ADDED | ID: node_5 | Type: classical_repeater | Position: (263, 448)
+2026-06-01 12:06:03 | INFO     | NODE_ADDED | ID: node_6 | Type: trusted_repeater_node | Position: (141, 202)
+2026-06-01 12:06:03 | INFO     | NODE_ADDED | ID: node_7 | Type: hybrid_repeater | Position: (160, 117)
+2026-06-01 12:06:03 | INFO     | NODE_ADDED | ID: node_8 | Type: classical_repeater | Position: (102, 65)
+2026-06-01 12:06:03 | INFO     | NODE_ADDED | ID: node_9 | Type: classical_repeater | Position: (82, 125)
+2026-06-01 12:06:03 | INFO     | TOPOLOGY_LOADED | File: /Users/master/Downloads/hello111.qkd | Nodes: 0 | Links: 0
+2026-06-01 12:06:06 | INFO     | NODE_MOVED | ID: node_7 | Final Position: (268, 277)
+2026-06-01 12:06:08 | INFO     | NODE_MOVED | ID: node_6 | Final Position: (115, 475)
+2026-06-01 12:06:10 | INFO     | NODE_MOVED | ID: node_8 | Final Position: (311, 57)
+2026-06-01 12:06:13 | INFO     | NODE_MOVED | ID: node_2 | Final Position: (369, 254)
+2026-06-01 12:06:15 | INFO     | NODE_MOVED | ID: node_3 | Final Position: (661, 516)
+2026-06-01 12:06:30 | INFO     | NODE_MOVED | ID: node_4 | Final Position: (994, 338)

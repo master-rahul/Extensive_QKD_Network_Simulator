@@ -1,0 +1,40 @@
+2026-05-29 14:46:17 | INFO     | ============================================================
+2026-05-29 14:46:17 | INFO     | QKD Canvas Logger Started
+2026-05-29 14:46:17 | INFO     | ============================================================
+2026-05-29 14:46:17 | INFO     | Application started successfully
+2026-05-29 14:46:21 | INFO     | MODE_CHANGED | New Mode: add_qkd_node
+2026-05-29 14:46:21 | INFO     | NODE_ADDED | ID: node_1 | Type: qkd_node | Position: (225, 207)
+2026-05-29 14:46:24 | INFO     | MODE_CHANGED | New Mode: add_qkd_node
+2026-05-29 14:46:24 | INFO     | NODE_ADDED | ID: node_2 | Type: qkd_node | Position: (408, 148)
+2026-05-29 15:47:26 | DEBUG    | Canvas clicked at (405, 154)
+2026-05-29 15:47:27 | DEBUG    | Canvas clicked at (658, 262)
+2026-05-29 15:47:27 | DEBUG    | Canvas clicked at (409, 153)
+2026-05-29 15:47:28 | INFO     | MODE_CHANGED | New Mode: select
+2026-05-29 15:47:29 | INFO     | NODE_MOVED | ID: node_2 | Final Position: (854, 361)
+2026-05-29 15:47:30 | INFO     | NODE_MOVED | ID: node_1 | Final Position: (255, 373)
+2026-05-29 15:47:31 | INFO     | MODE_CHANGED | New Mode: delete
+2026-05-29 15:47:31 | INFO     | NODE_DELETED | ID: node_1 | Type: node
+2026-05-29 15:47:32 | INFO     | MODE_CHANGED | New Mode: select
+2026-05-29 15:47:32 | DEBUG    | Canvas clicked at (361, 451)
+2026-05-29 15:47:32 | DEBUG    | Canvas clicked at (923, 394)
+2026-05-29 15:47:33 | INFO     | NODE_MOVED | ID: node_2 | Final Position: (504, 425)
+2026-05-29 15:47:34 | INFO     | MODE_CHANGED | New Mode: delete
+2026-05-29 15:47:34 | INFO     | NODE_DELETED | ID: node_2 | Type: node
+2026-05-29 15:47:35 | INFO     | MODE_CHANGED | New Mode: add_qkd_node
+2026-05-29 15:47:35 | INFO     | NODE_ADDED | ID: node_3 | Type: qkd_node | Position: (416, 235)
+2026-05-29 15:47:37 | DEBUG    | Canvas clicked at (405, 460)
+2026-05-29 15:47:37 | DEBUG    | Canvas clicked at (698, 523)
+2026-05-29 15:47:38 | INFO     | MODE_CHANGED | New Mode: add_qkd_node
+2026-05-29 15:47:38 | INFO     | NODE_ADDED | ID: node_4 | Type: qkd_node | Position: (760, 239)
+2026-05-29 15:47:39 | INFO     | MODE_CHANGED | New Mode: add_qkd_node
+2026-05-29 15:47:39 | INFO     | NODE_ADDED | ID: node_5 | Type: qkd_node | Position: (477, 712)
+2026-05-29 15:47:40 | INFO     | MODE_CHANGED | New Mode: delete
+2026-05-29 15:47:41 | INFO     | NODE_DELETED | ID: node_5 | Type: node
+2026-05-29 15:47:42 | INFO     | NODE_DELETED | ID: node_4 | Type: node
+2026-05-29 15:47:43 | INFO     | NODE_DELETED | ID: node_3 | Type: node
+2026-05-29 15:47:44 | INFO     | MODE_CHANGED | New Mode: add_qkd_node
+2026-05-29 15:47:45 | INFO     | NODE_ADDED | ID: node_6 | Type: qkd_node | Position: (422, 270)
+2026-05-29 15:47:45 | DEBUG    | Canvas clicked at (820, 418)
+2026-05-29 15:47:45 | DEBUG    | Canvas clicked at (964, 434)
+2026-05-29 15:47:45 | DEBUG    | Canvas clicked at (1076, 423)
+2026-05-29 15:47:46 | INFO     | MODE_CHANGED | New Mode: link_classical_link

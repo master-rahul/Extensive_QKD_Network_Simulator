@@ -1,0 +1,58 @@
+2026-06-01 12:08:28 | INFO     | ============================================================
+2026-06-01 12:08:28 | INFO     | QKD Canvas Logger Started
+2026-06-01 12:08:28 | INFO     | ============================================================
+2026-06-01 12:08:28 | INFO     | Application started successfully
+2026-06-01 12:10:39 | INFO     | MODE_CHANGED | New Mode: add_qkd_node
+2026-06-01 12:11:45 | INFO     | MODE_CHANGED | New Mode: add_qkd_node
+2026-06-01 12:11:46 | INFO     | NODE_ADDED | ID: node_1 | Type: qkd_node | Position: (219, 236)
+2026-06-01 12:11:46 | DEBUG    | Canvas clicked at (219, 237)
+2026-06-01 12:18:01 | INFO     | CANVAS_CLEARED | All nodes and links removed
+2026-06-01 12:18:01 | INFO     | NODE_ADDED | ID: node_2 | Type: qkd_node | Position: (218, 302)
+2026-06-01 12:18:01 | INFO     | NODE_ADDED | ID: node_3 | Type: qkd_node | Position: (751, 85)
+2026-06-01 12:18:01 | INFO     | NODE_ADDED | ID: node_4 | Type: classical_repeater | Position: (422, 362)
+2026-06-01 12:18:01 | INFO     | NODE_ADDED | ID: node_5 | Type: classical_node | Position: (303, 739)
+2026-06-01 12:18:01 | INFO     | NODE_ADDED | ID: node_6 | Type: classical_node | Position: (1142, 541)
+2026-06-01 12:18:01 | INFO     | NODE_ADDED | ID: node_7 | Type: classical_repeater | Position: (683, 315)
+2026-06-01 12:18:01 | INFO     | NODE_ADDED | ID: node_8 | Type: hybrid_repeater | Position: (443, 101)
+2026-06-01 12:18:01 | INFO     | NODE_ADDED | ID: node_9 | Type: qkd_node | Position: (1073, 216)
+2026-06-01 12:18:01 | INFO     | NODE_ADDED | ID: node_10 | Type: qkd_node | Position: (915, 796)
+2026-06-01 12:18:01 | INFO     | NODE_ADDED | ID: node_11 | Type: trusted_repeater_node | Position: (939, 75)
+2026-06-01 12:18:01 | INFO     | NODE_ADDED | ID: node_12 | Type: hybrid_repeater | Position: (656, 722)
+2026-06-01 12:18:01 | INFO     | TOPOLOGY_LOADED | File: /Users/master/Downloads/new_qkd.qkd | Nodes: 0 | Links: 0
+2026-06-01 12:43:45 | DEBUG    | Canvas clicked at (407, 778)
+2026-06-02 11:35:51 | DEBUG    | Canvas clicked at (720, 386)
+2026-06-02 11:35:51 | DEBUG    | Canvas clicked at (726, 390)
+2026-06-02 11:35:52 | DEBUG    | Canvas clicked at (676, 327)
+2026-06-02 11:35:53 | INFO     | MODE_CHANGED | New Mode: select
+2026-06-02 11:35:54 | INFO     | NODE_MOVED | ID: node_7 | Final Position: (842, 453)
+2026-06-02 11:35:57 | INFO     | NODE_MOVED | ID: node_4 | Final Position: (313, 583)
+2026-06-02 11:35:58 | INFO     | NODE_MOVED | ID: node_6 | Final Position: (1232, 610)
+2026-06-02 11:36:00 | INFO     | NODE_MOVED | ID: node_6 | Final Position: (1092, 508)
+2026-06-02 11:36:00 | INFO     | NODE_MOVED | ID: node_6 | Final Position: (1092, 508)
+2026-06-02 11:36:00 | INFO     | NODE_MOVED | ID: node_6 | Final Position: (1092, 508)
+2026-06-02 11:36:01 | DEBUG    | Canvas clicked at (848, 585)
+2026-06-02 11:36:02 | DEBUG    | Canvas clicked at (839, 600)
+2026-06-02 11:36:04 | INFO     | UNDO | Restored previous state
+2026-06-02 11:36:04 | INFO     | UNDO | Restored previous state
+2026-06-02 11:36:05 | INFO     | UNDO | Restored previous state
+2026-06-02 11:36:06 | INFO     | UNDO | Restored previous state
+2026-06-02 11:36:06 | INFO     | UNDO | Restored previous state
+2026-06-02 11:36:07 | INFO     | UNDO | Restored previous state
+2026-06-02 11:36:07 | INFO     | UNDO | Restored previous state
+2026-06-02 11:36:10 | INFO     | UNDO | Restored previous state
+2026-06-02 11:36:10 | INFO     | UNDO | Restored previous state
+2026-06-02 11:36:10 | INFO     | UNDO | Restored previous state
+2026-06-02 11:36:11 | INFO     | UNDO | Restored previous state
+2026-06-02 11:36:11 | INFO     | UNDO | Restored previous state
+2026-06-02 11:36:11 | INFO     | REDO | Restored state
+2026-06-02 11:36:11 | INFO     | REDO | Restored state
+2026-06-02 11:36:12 | INFO     | REDO | Restored state
+2026-06-02 11:36:12 | INFO     | REDO | Restored state
+2026-06-02 11:36:12 | INFO     | REDO | Restored state
+2026-06-02 11:36:12 | INFO     | REDO | Restored state
+2026-06-02 11:36:12 | INFO     | REDO | Restored state
+2026-06-02 11:36:13 | INFO     | REDO | Restored state
+2026-06-02 11:36:13 | INFO     | REDO | Restored state
+2026-06-02 11:36:13 | INFO     | REDO | Restored state
+2026-06-02 11:36:13 | INFO     | REDO | Restored state
+2026-06-02 11:36:14 | INFO     | REDO | Restored state

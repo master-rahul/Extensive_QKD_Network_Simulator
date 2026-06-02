@@ -12,6 +12,20 @@ from canvas_area import CanvasArea
 from logger import CanvasLogger
 from properties_dialog import PropertiesDialog
 from link_validator import LinkValidator
+
+"""
+Your Platform = Core Engine + Plugins
+
+Plugins can be:
+- Fiber models (standard SMF, MCF, FMF, hollow-core)
+- QKD protocols (BB84, MDI-QKD, TF-QKD, CV-QKD)
+- Repeater types (trusted, untrusted, entanglement-based)
+- Failure models (fiber cut, amplifier, Byzantine)
+- Protection strategies (1+1, restoration, key pooling)
+- Traffic models (Poisson, self-similar, measured traces)
+- Metrics collectors (availability, key starvation, cost)
+"""
+
 class QKDGuiApp:
     def __init__(self, root):
         self.root = root
