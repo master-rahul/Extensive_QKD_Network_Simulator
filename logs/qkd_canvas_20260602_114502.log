@@ -1,0 +1,26 @@
+2026-06-02 11:45:02 | INFO     | ============================================================
+2026-06-02 11:45:02 | INFO     | QKD Canvas Logger Started
+2026-06-02 11:45:02 | INFO     | ============================================================
+2026-06-02 11:45:02 | INFO     | Application started successfully
+2026-06-02 11:45:13 | INFO     | MODE_CHANGED | New Mode: add_qkd_node
+2026-06-02 11:45:13 | INFO     | NODE_ADDED | ID: node_1 | Type: qkd_node | Position: (291, 132)
+2026-06-02 11:45:15 | DEBUG    | Canvas clicked at (252, 194)
+2026-06-02 11:45:16 | INFO     | MODE_CHANGED | New Mode: add_qkd_node
+2026-06-02 11:45:17 | INFO     | NODE_ADDED | ID: node_2 | Type: qkd_node | Position: (748, 157)
+2026-06-02 11:45:23 | INFO     | MODE_CHANGED | New Mode: add_classical_node
+2026-06-02 11:45:23 | INFO     | NODE_ADDED | ID: node_3 | Type: classical_node | Position: (257, 384)
+2026-06-02 11:45:25 | INFO     | MODE_CHANGED | New Mode: link_quantum_link
+2026-06-02 11:45:27 | INFO     | LINK_ADDED | ID: link_1 | Type: quantum_link | Source: node_1 | Target: node_2
+2026-06-02 11:45:30 | DEBUG    | Canvas clicked at (756, 164)
+2026-06-02 11:45:31 | DEBUG    | Canvas clicked at (756, 164)
+2026-06-02 11:45:31 | DEBUG    | Canvas clicked at (293, 143)
+2026-06-02 11:45:31 | DEBUG    | Canvas clicked at (293, 143)
+2026-06-02 11:45:32 | DEBUG    | Canvas clicked at (290, 137)
+2026-06-02 11:45:32 | DEBUG    | Canvas clicked at (290, 137)
+2026-06-02 11:45:33 | DEBUG    | Canvas clicked at (431, 128)
+2026-06-02 11:45:33 | DEBUG    | Canvas clicked at (433, 129)
+2026-06-02 11:45:34 | DEBUG    | Canvas clicked at (377, 541)
+2026-06-02 11:45:34 | DEBUG    | Canvas clicked at (197, 73)
+2026-06-02 11:45:35 | DEBUG    | Canvas clicked at (704, 530)
+2026-06-02 11:45:35 | DEBUG    | Canvas clicked at (705, 529)
+2026-06-02 11:45:35 | DEBUG    | Canvas clicked at (708, 529)
